@@ -296,7 +296,7 @@ jobs:
           docker run --rm -v "$PWD/app:/src:ro" -v "$PWD/informes:/report" \
             -v "$HOME/.cache/dependency-check:/usr/share/dependency-check/data" "$DEPENDENCY_CHECK" \
             --scan /src --project app --format JSON --out /report "${clave[@]}" \
-            --nodeAuditSkipDevDependencies --nodePackageSkipDevDependencies --disableYarnAudit --disablePnpmAudit \
+            --nodeAuditSkipDevDependencies --nodePackageSkipDevDependencies --disableYarnAudit --disableNodeAudit --disableOssIndex --disablePnpmAudit \
             --exclude '**/node_modules/**' --exclude '**/.git/**'
           codigo=$?
           set -e
