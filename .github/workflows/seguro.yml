@@ -288,7 +288,7 @@ jobs:
         if: inputs.modo == 'completo'
         timeout-minutes: 90
         run: |
-          mkdir -p ~/.cache/dependency-check && chmod -R 777 ~/.cache/dependency-check informes
+          mkdir -p ~/.cache/dependency-check && chmod -R 777 ~/.cache/dependency-check && chmod 777 informes
           clave=()
           [ -n "$NVD_API_KEY" ] && clave=(--nvdApiKey "$NVD_API_KEY")
           inicio=$(date +%s.%N)
