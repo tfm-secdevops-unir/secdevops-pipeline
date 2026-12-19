@@ -67,7 +67,7 @@ def fecha(texto):
 
 
 def segundos(inicio, fin, decimales=1):
-    if inicio is None or fin is None:
+    if inicio is None or fin is None or fin < inicio:  # los jobs omitidos traen marcas inconsistentes
         return ''
     return round((fin - inicio).total_seconds(), decimales)
 
