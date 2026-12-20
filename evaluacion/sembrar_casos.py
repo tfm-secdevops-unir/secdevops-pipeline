@@ -112,6 +112,7 @@ WORKDIR /app
 COPY --from=dependencias /app/node_modules ./node_modules
 COPY package.json ./
 COPY src ./src
+RUN apk upgrade --no-cache
 USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=3s CMD wget -qO- http://127.0.0.1:3000/api/health || exit 1
