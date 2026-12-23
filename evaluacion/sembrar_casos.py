@@ -10,6 +10,7 @@ import json
 import os
 import random
 import re
+import shutil
 import subprocess
 import sys
 
@@ -31,12 +32,13 @@ def sh(*args, cwd=None):
 
 
 def leer(ruta):
-    with open(os.path.join(arbol, ruta)) as f:
+    with open(os.path.join(arbol, ruta), encoding='utf-8') as f:
         return f.read()
 
 
 def escribir(ruta, texto):
-    with open(os.path.join(arbol, ruta), 'w') as f:
+    # UTF-8 y LF explícitos: en Windows Python escribiría cp1252 y CRLF.
+    with open(os.path.join(arbol, ruta), 'w', encoding='utf-8', newline='\n') as f:
         f.write(texto)
 
 
@@ -56,8 +58,8 @@ def dependencia(nombre, version, overrides=None):
     if overrides:
         pkg['overrides'] = overrides
     escribir('backend/package.json', json.dumps(pkg, indent=2) + '\n')
-    # Lockfile v2: lo leen tanto npm 10 como el npm 6 de node:14 (caso C08).
-    sh('npm', 'install', '--package-lock-only', '--lockfile-version', '2', '--ignore-scripts', '--no-audit',
+    # Lockfile v2: lo leen tanto npm 10 como el npm 6 de node:14 (caso C08). En Windows npm es npm.cmd.
+    sh(shutil.which('npm') or 'npm', 'install', '--package-lock-only', '--lockfile-version', '2', '--ignore-scripts', '--no-audit',
        '--no-fund', cwd=os.path.join(arbol, 'backend'))
 
 
