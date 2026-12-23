@@ -76,7 +76,10 @@ def excepcion(caduca, solicitante='f4biaan', aprobador='jbroncano'):
 
 
 def cambiar_from(nuevo):
-    escribir(BACKEND, FROM_NODE.sub('FROM ' + nuevo, leer(BACKEND), count=1))
+    texto = FROM_NODE.sub('FROM ' + nuevo, leer(BACKEND), count=1)
+    if 'alpine' not in nuevo:  # node:latest es Debian y no tiene apk
+        texto = texto.replace('RUN apk upgrade --no-cache\n', '')
+    escribir(BACKEND, texto)
 
 
 def quitar_ultimo_user(ruta):
