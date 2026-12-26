@@ -579,6 +579,8 @@ jobs:
         if: always()
         run: |
           mkdir -p informes
+          # Trivy y Grype escriben como root en su contenedor: sin esto, la caché no se puede guardar.
+          sudo chown -R "$(id -u):$(id -g)" ~/.cache/trivy ~/.cache/grype 2>/dev/null || true
           cp ~/.cache/trivy/db/metadata.json informes/bd-trivy-image.json || true
           if [ -d ~/.cache/grype/db ]; then
             docker run --rm -v "$HOME/.cache/grype:/.cache/grype" "$GRYPE" db status -o json > informes/bd-grype.json || true
