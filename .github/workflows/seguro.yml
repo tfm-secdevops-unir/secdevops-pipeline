@@ -259,31 +259,59 @@ jobs:
           ref: ${{ needs.plantilla.outputs.sha }}
           path: plantilla
           persist-credentials: false
-      - id: fecha
-        run: echo "hoy=$(date -u +%F)" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      - &clave-bases
+        id: fecha
+        env:
+          CONGELADA: ${{ inputs.fecha-referencia }}
+        # En la campaña (fecha de referencia fijada) las bases son una única instantánea que no se actualiza.
+        run: echo "clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}" >> "$GITHUB_OUTPUT"
+      - id: bd-trivy
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/trivy
-          key: trivy-db-${{ steps.fecha.outputs.hoy }}
-          restore-keys: trivy-db-
+          key: trivy-db-${{ steps.fecha.outputs.clave }}
+          restore-keys: ${{ inputs.fecha-referencia == '' && 'trivy-db-' || '' }}
+      - id: bd-alternativa
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: inputs.modo == 'completo'
+        with:
+          path: ~/.cache/dependency-check
+          key: dependency-check-${{ steps.fecha.outputs.clave }}
+          restore-keys: ${{ inputs.fecha-referencia == '' && 'dependency-check-' || '' }}
+      - &congelar-bases
+        name: Bases de vulnerabilidades congeladas (campaña)
+        if: inputs.fecha-referencia != ''
+        env:
+          HIT_TRIVY: ${{ steps.bd-trivy.outputs.cache-hit }}
+          HIT_ALTERNATIVA: ${{ steps.bd-alternativa.outputs.cache-hit }}
+          MODO: ${{ inputs.modo }}
+          RAMA_DEFECTO: ${{ github.event.repository.default_branch }}
+        # Solo la rama por defecto crea la instantánea: su caché es la única que ven las ramas de casos.
+        run: |
+          congelar() {
+            if [ "$1" = true ]; then shift; printf '%s\n' "$@" >> "$GITHUB_ENV"
+            elif [ "$GITHUB_REF_NAME" != "$RAMA_DEFECTO" ]; then
+              echo "::error::No existe la instantánea de las bases. Lanza antes la campaña en $RAMA_DEFECTO para crearla."
+              exit 1
+            fi
+          }
+          congelar "$HIT_TRIVY" TRIVY_SKIP_DB_UPDATE=true TRIVY_SKIP_JAVA_DB_UPDATE=true TRIVY_SKIP_CHECK_UPDATE=true
+          if [ "$MODO" = completo ]; then
+            congelar "$HIT_ALTERNATIVA" DC_ACTUALIZAR=--noupdate GRYPE_DB_AUTO_UPDATE=false GRYPE_DB_VALIDATE_AGE=false
+          fi
       - name: Trivy fs (principal; solo dependencias de producción)
         run: |
           mkdir -p informes ~/.cache/trivy
           inicio=$(date +%s.%N)
           set +e
           docker run --rm -v "$PWD/app:/repo" -w /repo -v "$PWD/informes:/out" -v "$HOME/.cache/trivy:/root/.cache/trivy" \
+            -e TRIVY_SKIP_DB_UPDATE -e TRIVY_SKIP_JAVA_DB_UPDATE \
             "$TRIVY" fs --scanners vuln --format json --output /out/trivy-fs.json --quiet .
           codigo=$?
           set -e
           python3 plantilla/scripts/normalizar.py trivy-fs --version 0.76.2 --informe informes/trivy-fs.json \
             --codigo "$codigo" --inicio "$inicio" --salida informes/resumen-trivy-fs.json
           docker run --rm -v "$PWD/informes:/out" "$TRIVY" convert --format sarif --output /out/trivy-fs.sarif /out/trivy-fs.json || true
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        if: inputs.modo == 'completo'
-        with:
-          path: ~/.cache/dependency-check
-          key: dependency-check-${{ steps.fecha.outputs.hoy }}
-          restore-keys: dependency-check-
       - name: OWASP Dependency-Check (alternativa)
         if: inputs.modo == 'completo'
         timeout-minutes: 90
@@ -295,7 +323,7 @@ jobs:
           set +e
           docker run --rm -v "$PWD/app:/src:ro" -v "$PWD/informes:/report" \
             -v "$HOME/.cache/dependency-check:/usr/share/dependency-check/data" "$DEPENDENCY_CHECK" \
-            --scan /src --project app --format JSON --out /report "${clave[@]}" \
+            --scan /src --project app --format JSON --out /report "${clave[@]}" $DC_ACTUALIZAR \
             --nodeAuditSkipDevDependencies --nodePackageSkipDevDependencies --disableYarnAudit --disablePnpmAudit \
             --exclude '**/node_modules/**' --exclude '**/.git/**'
           codigo=$?
@@ -303,6 +331,12 @@ jobs:
           python3 plantilla/scripts/normalizar.py dependency-check --version 13.0.0 \
             --informe informes/dependency-check-report.json --codigo "$codigo" --inicio "$inicio" \
             --salida informes/resumen-dependency-check.json
+      - name: Versión de las bases usadas
+        if: always()
+        run: |
+          mkdir -p informes
+          cp ~/.cache/trivy/db/metadata.json informes/bd-trivy-fs.json || true
+          ls -l --time-style=+%FT%T ~/.cache/dependency-check/ > informes/bd-dependency-check.txt 2>/dev/null || true
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
@@ -471,15 +505,21 @@ jobs:
     steps:
       - *checkout-app
       - *checkout-plantilla
-      - id: fecha
-        run: echo "hoy=$(date -u +%F)" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      - *clave-bases
+      - id: bd-trivy
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: |
-            ~/.cache/trivy
-            ~/.cache/grype
-          key: escaneres-db-${{ steps.fecha.outputs.hoy }}
-          restore-keys: escaneres-db-
+          path: ~/.cache/trivy
+          key: trivy-imagen-db-${{ steps.fecha.outputs.clave }}
+          restore-keys: ${{ inputs.fecha-referencia == '' && 'trivy-imagen-db-' || '' }}
+      - id: bd-alternativa
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: inputs.modo == 'completo'
+        with:
+          path: ~/.cache/grype
+          key: grype-db-${{ steps.fecha.outputs.clave }}
+          restore-keys: ${{ inputs.fecha-referencia == '' && 'grype-db-' || '' }}
+      - *congelar-bases
       - name: Construir la imagen (no se publica)
         run: docker build -t "$IMAGEN" "app/$CONTEXTO"
       - name: Trivy image (principal)
@@ -488,7 +528,7 @@ jobs:
           inicio=$(date +%s.%N)
           set +e
           docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD/informes:/out" \
-            -v "$HOME/.cache/trivy:/root/.cache/trivy" "$TRIVY" image --scanners vuln --format json \
+            -v "$HOME/.cache/trivy:/root/.cache/trivy" -e TRIVY_SKIP_DB_UPDATE -e TRIVY_SKIP_JAVA_DB_UPDATE -e TRIVY_SKIP_CHECK_UPDATE "$TRIVY" image --scanners vuln --format json \
             --output /out/trivy-image.json --quiet "$IMAGEN"
           codigo=$?
           set -e
@@ -499,13 +539,13 @@ jobs:
       - name: SBOM CycloneDX
         run: |
           docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD/informes:/out" \
-            -v "$HOME/.cache/trivy:/root/.cache/trivy" "$TRIVY" image --format cyclonedx \
+            -v "$HOME/.cache/trivy:/root/.cache/trivy" -e TRIVY_SKIP_DB_UPDATE -e TRIVY_SKIP_JAVA_DB_UPDATE -e TRIVY_SKIP_CHECK_UPDATE "$TRIVY" image --format cyclonedx \
             --output /out/sbom.cdx.json --quiet "$IMAGEN"
       - name: Trivy config (Dockerfile)
         run: |
           inicio=$(date +%s.%N)
           set +e
-          docker run --rm -v "$PWD/app:/repo" -w /repo -v "$PWD/informes:/out" -v "$HOME/.cache/trivy:/root/.cache/trivy" \
+          docker run --rm -v "$PWD/app:/repo" -w /repo -v "$PWD/informes:/out" -v "$HOME/.cache/trivy:/root/.cache/trivy" -e TRIVY_SKIP_DB_UPDATE -e TRIVY_SKIP_JAVA_DB_UPDATE -e TRIVY_SKIP_CHECK_UPDATE \
             "$TRIVY" config --misconfig-scanners dockerfile --format json --output /out/trivy-config.json --quiet "$CONTEXTO"
           codigo=$?
           set -e
@@ -528,12 +568,21 @@ jobs:
           mkdir -p ~/.cache/grype
           inicio=$(date +%s.%N)
           set +e
-          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$HOME/.cache/grype:/root/.cache/grype" \
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$HOME/.cache/grype:/.cache/grype" \
+            -e GRYPE_DB_AUTO_UPDATE -e GRYPE_DB_VALIDATE_AGE \
             "$GRYPE" "docker:$IMAGEN" -o json -q > informes/grype.json
           codigo=$?
           set -e
           python3 plantilla/scripts/normalizar.py grype --version 0.121.1 --objetivo "$CONTEXTO" \
             --informe informes/grype.json --codigo "$codigo" --inicio "$inicio" --salida informes/resumen-grype.json
+      - name: Versión de las bases usadas
+        if: always()
+        run: |
+          mkdir -p informes
+          cp ~/.cache/trivy/db/metadata.json informes/bd-trivy-image.json || true
+          if [ -d ~/.cache/grype/db ]; then
+            docker run --rm -v "$HOME/.cache/grype:/.cache/grype" "$GRYPE" db status -o json > informes/bd-grype.json || true
+          fi
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
