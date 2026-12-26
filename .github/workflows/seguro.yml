@@ -585,7 +585,7 @@ jobs:
         run: |
           inicio=$(date +%s.%N)
           set +e
-          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD/informes:/out" \
+          docker run --rm -u root -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD/informes:/out" \
             -e DOCKER_SCOUT_HUB_USER -e DOCKER_SCOUT_HUB_PASSWORD \
             "$DOCKER_SCOUT" cves "local://$IMAGEN" --format sarif --output /out/docker-scout.sarif
           codigo=$?
