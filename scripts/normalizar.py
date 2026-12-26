@@ -14,6 +14,7 @@ import datetime
 import json
 import sys
 import time
+import urllib.parse
 
 ESQUEMA = 1
 
@@ -26,6 +27,7 @@ CODIGOS_OK = {
     'trivy-image': {0},
     'trivy-config': {0},
     'grype': {0},
+    'docker-scout': {0},
     'dependency-check': {0},
     'docker-inspect': {0},
     'zap': {0, 1, 2},          # 1 y 2: alertas FAIL o WARN
@@ -35,13 +37,14 @@ CAPAS = {
     'gitleaks': 'secretos', 'trufflehog': 'secretos',
     'semgrep': 'sast',
     'trivy-fs': 'dependencias', 'dependency-check': 'dependencias',
-    'trivy-image': 'imagen', 'grype': 'imagen', 'docker-inspect': 'imagen',
+    'trivy-image': 'imagen', 'grype': 'imagen', 'docker-scout': 'imagen', 'docker-inspect': 'imagen',
     'trivy-config': 'configuracion',
     'zap': 'dast',
 }
 
 ROL_POR_DEFECTO = {
     'trufflehog': 'alternativa', 'dependency-check': 'alternativa', 'grype': 'alternativa',
+    'docker-scout': 'alternativa',
     'zap': 'complementaria',
 }
 
@@ -125,6 +128,26 @@ def grype(datos, _):
                        a['name'], a['version'], corregida)
 
 
+def docker_scout(datos, _):
+    # SARIF de "docker scout cves": el paquete (purl) y la versión corregida van en el texto del mensaje.
+    run = datos['runs'][0]
+    reglas = {r['id']: r for r in run['tool']['driver'].get('rules', [])}
+    for r in run.get('results', []):
+        campos = {}
+        for linea in r['message']['text'].splitlines():
+            clave, sep, valor = linea.partition(':')
+            if sep:
+                campos[clave.strip()] = valor.strip()
+        purl = campos.get('Package', '')
+        tipo, _, ruta = purl.split('?')[0].removeprefix('pkg:').partition('/')
+        ruta, _, version = urllib.parse.unquote(ruta).rpartition('@')
+        nombre = ruta if tipo == 'npm' else ruta.split('/')[-1]  # npm conserva el ámbito (@org/paquete)
+        corregida = campos.get('Fixed version')
+        sev = campos.get('Severity') or reglas.get(r['ruleId'], {}).get('properties', {}).get('cvssV3_severity')
+        yield hallazgo(f"{r['ruleId']}:{nombre}@{version}", 'vulnerabilidad', severidad(sev), r['ruleId'],
+                       purl, '', nombre, version, None if corregida in (None, '', 'not fixed') else corregida)
+
+
 def dependency_check(datos, _):
     # Dependency-Check no informa de la versión corregida: corregida_en queda
     # como "desconocida" y la puerta la trata como corrección disponible.
@@ -176,7 +199,8 @@ def zap(datos, _):
 LECTORES = {
     'gitleaks': gitleaks, 'trufflehog': trufflehog, 'semgrep': semgrep,
     'trivy-fs': trivy_vulnerabilidades, 'trivy-image': trivy_vulnerabilidades,
-    'trivy-config': trivy_config, 'grype': grype, 'dependency-check': dependency_check,
+    'trivy-config': trivy_config, 'grype': grype, 'docker-scout': docker_scout,
+    'dependency-check': dependency_check,
     'docker-inspect': docker_inspect, 'zap': zap,
 }
 

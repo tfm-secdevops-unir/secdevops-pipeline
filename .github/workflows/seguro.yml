@@ -108,6 +108,7 @@ env:
   SEMGREP: semgrep/semgrep:1.183.0@sha256:2e45517a85e13a9cca14a2a00df6bb48affd66b8ebfae1b0991cd57578362fb0
   TRIVY: aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
   GRYPE: anchore/grype:v0.121.1@sha256:6b06708b036f74b2cd70e94b706b4586af96d1932e6ac46255940b2e39dd44a9
+  DOCKER_SCOUT: docker/scout-cli:1.30.0@sha256:01f7e63d8ee0668b2c19f09920d7e7eff8d3e507ca931df2b8c00ae19b71d588
   DEPENDENCY_CHECK: owasp/dependency-check:13.0.0@sha256:0e8f69ad5b00d62000937f4e57189812343f6903d9c83ee712012d51542a020a
   ZAP: ghcr.io/zaproxy/zaproxy:2.17.0@sha256:9624669db72f54d86c4b46a7064518bd9bf79d8c61a4c31befa9923489f328af
 
@@ -575,6 +576,23 @@ jobs:
           set -e
           python3 plantilla/scripts/normalizar.py grype --version 0.121.1 --objetivo "$CONTEXTO" \
             --informe informes/grype.json --codigo "$codigo" --inicio "$inicio" --salida informes/resumen-grype.json
+      - name: Docker Scout (alternativa)
+        if: inputs.modo == 'completo'
+        env:
+          # Scout consulta su base en la nube de Docker: necesita cuenta y no se puede congelar.
+          DOCKER_SCOUT_HUB_USER: ${{ secrets.DOCKERHUB_USUARIO }}
+          DOCKER_SCOUT_HUB_PASSWORD: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          inicio=$(date +%s.%N)
+          set +e
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD/informes:/out" \
+            -e DOCKER_SCOUT_HUB_USER -e DOCKER_SCOUT_HUB_PASSWORD \
+            "$DOCKER_SCOUT" cves "local://$IMAGEN" --format sarif --output /out/docker-scout.sarif
+          codigo=$?
+          set -e
+          python3 plantilla/scripts/normalizar.py docker-scout --version 1.30.0 --objetivo "$CONTEXTO" \
+            --informe informes/docker-scout.sarif --codigo "$codigo" --inicio "$inicio" \
+            --salida informes/resumen-docker-scout.json
       - name: Versión de las bases usadas
         if: always()
         run: |

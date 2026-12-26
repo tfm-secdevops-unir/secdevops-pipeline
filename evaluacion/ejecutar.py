@@ -22,7 +22,7 @@ import sys
 import time
 
 HERRAMIENTAS = ['gitleaks', 'trufflehog', 'semgrep', 'trivy-fs', 'dependency-check',
-                'trivy-image', 'grype', 'trivy-config', 'docker-inspect', 'zap']
+                'trivy-image', 'grype', 'docker-scout', 'trivy-config', 'docker-inspect', 'zap']
 BLOQUEO = {'bloquear', 'indeterminado'}
 RE_RUN = re.compile(r'/actions/runs/(\d+)')
 FECHA_DEFECTO = '2026-11-07'
