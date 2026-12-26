@@ -123,6 +123,30 @@ def test_cli_codigo_de_salida():
     assert ok.returncode == 0 and roja.returncode == 1
 
 
+def test_normalizar_docker_scout():
+    # Lector de "docker scout cves --format sarif": paquete npm con ámbito y sin corrección en apk.
+    texto = ('  Vulnerability   : {}\n  Severity        : {}\n  Package         : {}\n'
+             '  Fixed version   : {}\n')
+    resultados = [('CVE-2021-23337', 'HIGH', 'pkg:npm/lodash@4.17.20', '4.17.21'),
+                  ('CVE-1', 'CRITICAL', 'pkg:npm/%40babel/core@7.0.0', '7.0.1'),
+                  ('CVE-2', 'MEDIUM', 'pkg:apk/alpine/gcc@12.2.1?os_name=alpine', 'not fixed')]
+    sarif = {'runs': [{'tool': {'driver': {'name': 'docker scout', 'rules': []}},
+                       'results': [{'ruleId': r[0], 'message': {'text': texto.format(*r)}} for r in resultados]}]}
+    normalizar = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'normalizar.py')
+    with tempfile.TemporaryDirectory() as d:
+        with open(os.path.join(d, 'scout.sarif'), 'w') as f:
+            json.dump(sarif, f)
+        subprocess.run([sys.executable, normalizar, 'docker-scout', '--informe', os.path.join(d, 'scout.sarif'),
+                        '--codigo', '0', '--salida', os.path.join(d, 'r.json')], check=True, capture_output=True)
+        with open(os.path.join(d, 'r.json')) as f:
+            r = json.load(f)
+    assert r['estado'] == 'ok' and r['rol'] == 'alternativa' and r['capa'] == 'imagen'
+    assert [(h['id'], h['severidad'], h['corregida_en']) for h in r['hallazgos']] == [
+        ('CVE-2021-23337:lodash@4.17.20', 'alta', '4.17.21'),
+        ('CVE-1:@babel/core@7.0.0', 'critica', '7.0.1'),
+        ('CVE-2:gcc@12.2.1', 'media', None)]
+
+
 if __name__ == '__main__':
     pruebas = [v for k, v in sorted(globals().items()) if k.startswith('test_')]
     for prueba in pruebas:

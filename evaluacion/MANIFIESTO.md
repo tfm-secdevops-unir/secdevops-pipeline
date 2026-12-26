@@ -22,6 +22,7 @@ Recoge todo lo que debe permanecer fijo durante la campaña de evaluación (fase
 | Semgrep | `semgrep/semgrep:1.183.0@sha256:2e45517a…2fb0` |
 | Trivy | `aquasec/trivy:0.76.2@sha256:8f6bb947…68fb` |
 | Grype | `anchore/grype:v0.121.1@sha256:6b06708b…44a9` |
+| Docker Scout | `docker/scout-cli:1.30.0@sha256:01f7e63d…d588` (requiere los *secrets* `DOCKERHUB_USUARIO` y `DOCKERHUB_TOKEN`) |
 | OWASP Dependency-Check | `owasp/dependency-check:13.0.0@sha256:0e8f69ad…020a` |
 | OWASP ZAP | `ghcr.io/zaproxy/zaproxy:2.17.0@sha256:9624669d…328af` |
 
@@ -53,5 +54,6 @@ GitHub elimina las cachés que llevan 7 días sin usarse. Si la campaña se deti
 | `apk upgrade` en las imágenes de backend y frontend | La imagen depende del día de construcción, aunque la base esté fijada por digest | Digest de la imagen construida y SBOM (`sbom.cdx.json`) en cada ejecución |
 | Paquetes de reglas de Semgrep (`p/javascript`, `p/nodejs`, `p/expressjs`, `p/owasp-top-ten`) | Se descargan del registro en cada ejecución | Fecha de la ejecución; se comprueba que el resultado de los casos de SAST no varía entre repeticiones |
 | Imagen del ejecutor (`ubuntu-24.04`) | GitHub la actualiza cada semana | Versión de la imagen que aparece en el registro de cada job |
+| Base de vulnerabilidades de Docker Scout | Scout la consulta en la nube de Docker en cada análisis; no admite una copia local | Fecha y hora de cada ejecución; se informa la variación entre repeticiones y se compara con Trivy y Grype (congeladas) |
 | `mongo:7` del staging | Etiqueta sin digest; solo afecta al DAST | Registro del job `dast` |
 | Carga de los ejecutores compartidos | No se controla | Hora de cada ejecución en `duraciones.csv` |
