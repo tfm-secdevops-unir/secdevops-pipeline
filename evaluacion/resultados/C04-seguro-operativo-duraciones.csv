@@ -1,0 +1,751 @@
+caso,repeticion,run_id,nivel,job,paso,inicio,fin,duracion_s,conclusion
+C04,5,52148977966,job,seguro / politica-ramas,,2026-12-27T18:00:22+00:00,2026-12-27T18:00:26+00:00,4.0,success
+C04,5,52148977966,paso,seguro / politica-ramas,Set up job,2026-12-27T18:00:23+00:00,2026-12-27T18:00:23+00:00,0.0,success
+C04,5,52148977966,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:00:23+00:00,2026-12-27T18:00:23+00:00,0.0,skipped
+C04,5,52148977966,paso,seguro / politica-ramas,Complete job,2026-12-27T18:00:23+00:00,2026-12-27T18:00:23+00:00,0.0,success
+C04,5,52148977966,job,seguro / plantilla,,2026-12-27T18:00:23+00:00,2026-12-27T18:00:28+00:00,5.0,success
+C04,5,52148977966,paso,seguro / plantilla,Set up job,2026-12-27T18:00:24+00:00,2026-12-27T18:00:24+00:00,0.0,success
+C04,5,52148977966,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:00:24+00:00,2026-12-27T18:00:26+00:00,2.0,success
+C04,5,52148977966,paso,seguro / plantilla,Complete job,2026-12-27T18:00:26+00:00,2026-12-27T18:00:26+00:00,0.0,success
+C04,5,52148977966,job,base,,2026-12-27T18:00:20+00:00,2026-12-27T18:00:19+00:00,,skipped
+C04,5,52148977966,job,seguro / secretos,,2026-12-27T18:00:30+00:00,2026-12-27T18:00:41+00:00,11.0,success
+C04,5,52148977966,paso,seguro / secretos,Set up job,2026-12-27T18:00:31+00:00,2026-12-27T18:00:32+00:00,1.0,success
+C04,5,52148977966,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:32+00:00,2026-12-27T18:00:33+00:00,1.0,success
+C04,5,52148977966,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:33+00:00,2026-12-27T18:00:34+00:00,1.0,success
+C04,5,52148977966,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:00:34+00:00,2026-12-27T18:00:37+00:00,3.0,success
+C04,5,52148977966,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:00:37+00:00,2026-12-27T18:00:37+00:00,0.0,skipped
+C04,5,52148977966,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:00:37+00:00,2026-12-27T18:00:39+00:00,2.0,success
+C04,5,52148977966,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:39+00:00,2026-12-27T18:00:39+00:00,0.0,success
+C04,5,52148977966,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:39+00:00,2026-12-27T18:00:39+00:00,0.0,success
+C04,5,52148977966,paso,seguro / secretos,Complete job,2026-12-27T18:00:39+00:00,2026-12-27T18:00:39+00:00,0.0,success
+C04,5,52148977966,job,seguro / sast,,2026-12-27T18:00:30+00:00,2026-12-27T18:01:02+00:00,32.0,success
+C04,5,52148977966,paso,seguro / sast,Set up job,2026-12-27T18:00:31+00:00,2026-12-27T18:00:32+00:00,1.0,success
+C04,5,52148977966,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:32+00:00,2026-12-27T18:00:33+00:00,1.0,success
+C04,5,52148977966,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:33+00:00,2026-12-27T18:00:34+00:00,1.0,success
+C04,5,52148977966,paso,seguro / sast,Semgrep,2026-12-27T18:00:34+00:00,2026-12-27T18:00:57+00:00,23.0,success
+C04,5,52148977966,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:00:57+00:00,2026-12-27T18:00:59+00:00,2.0,success
+C04,5,52148977966,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:59+00:00,2026-12-27T18:00:59+00:00,0.0,success
+C04,5,52148977966,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:59+00:00,2026-12-27T18:00:59+00:00,0.0,success
+C04,5,52148977966,paso,seguro / sast,Complete job,2026-12-27T18:00:59+00:00,2026-12-27T18:00:59+00:00,0.0,success
+C04,5,52148977966,job,seguro / dependencias,,2026-12-27T18:00:30+00:00,2026-12-27T18:00:46+00:00,16.0,success
+C04,5,52148977966,paso,seguro / dependencias,Set up job,2026-12-27T18:00:31+00:00,2026-12-27T18:00:32+00:00,1.0,success
+C04,5,52148977966,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:32+00:00,2026-12-27T18:00:33+00:00,1.0,success
+C04,5,52148977966,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:33+00:00,2026-12-27T18:00:33+00:00,0.0,success
+C04,5,52148977966,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:00:33+00:00,2026-12-27T18:00:33+00:00,0.0,success
+C04,5,52148977966,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:00:33+00:00,2026-12-27T18:00:38+00:00,5.0,success
+C04,5,52148977966,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:00:38+00:00,2026-12-27T18:00:38+00:00,0.0,skipped
+C04,5,52148977966,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:00:38+00:00,2026-12-27T18:00:38+00:00,0.0,success
+C04,5,52148977966,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:00:38+00:00,2026-12-27T18:00:44+00:00,6.0,success
+C04,5,52148977966,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:00:44+00:00,2026-12-27T18:00:44+00:00,0.0,skipped
+C04,5,52148977966,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:00:44+00:00,2026-12-27T18:00:44+00:00,0.0,success
+C04,5,52148977966,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:00:44+00:00,2026-12-27T18:00:44+00:00,0.0,success
+C04,5,52148977966,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:00:44+00:00,2026-12-27T18:00:45+00:00,1.0,success
+C04,5,52148977966,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:45+00:00,2026-12-27T18:00:45+00:00,0.0,success
+C04,5,52148977966,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:00:45+00:00,2026-12-27T18:00:45+00:00,0.0,success
+C04,5,52148977966,paso,seguro / dependencias,Complete job,2026-12-27T18:00:45+00:00,2026-12-27T18:00:45+00:00,0.0,success
+C04,5,52148977966,job,seguro / puerta-previa,,2026-12-27T18:01:05+00:00,2026-12-27T18:01:14+00:00,9.0,failure
+C04,5,52148977966,paso,seguro / puerta-previa,Set up job,2026-12-27T18:01:06+00:00,2026-12-27T18:01:07+00:00,1.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:07+00:00,2026-12-27T18:01:08+00:00,1.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:08+00:00,2026-12-27T18:01:09+00:00,1.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:01:09+00:00,2026-12-27T18:01:10+00:00,1.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:01:10+00:00,2026-12-27T18:01:10+00:00,0.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:01:10+00:00,2026-12-27T18:01:11+00:00,1.0,failure
+C04,5,52148977966,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:01:11+00:00,2026-12-27T18:01:11+00:00,0.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:01:11+00:00,2026-12-27T18:01:12+00:00,1.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:12+00:00,2026-12-27T18:01:12+00:00,0.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:12+00:00,2026-12-27T18:01:12+00:00,0.0,success
+C04,5,52148977966,paso,seguro / puerta-previa,Complete job,2026-12-27T18:01:12+00:00,2026-12-27T18:01:12+00:00,0.0,success
+C04,5,52148977966,job,seguro / php,,2026-12-27T18:01:15+00:00,2026-12-27T18:01:14+00:00,,skipped
+C04,5,52148977966,job,seguro / resultado,,2026-12-27T18:01:17+00:00,2026-12-27T18:01:22+00:00,5.0,failure
+C04,5,52148977966,paso,seguro / resultado,Set up job,2026-12-27T18:01:18+00:00,2026-12-27T18:01:18+00:00,0.0,success
+C04,5,52148977966,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:01:18+00:00,2026-12-27T18:01:18+00:00,0.0,skipped
+C04,5,52148977966,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:01:18+00:00,2026-12-27T18:01:20+00:00,2.0,failure
+C04,5,52148977966,paso,seguro / resultado,Complete job,2026-12-27T18:01:20+00:00,2026-12-27T18:01:20+00:00,0.0,success
+C04,5,52148977966,job,seguro / node,,2026-12-27T18:01:15+00:00,2026-12-27T18:01:14+00:00,,skipped
+C04,5,52148977966,job,seguro / java,,2026-12-27T18:01:15+00:00,2026-12-27T18:01:14+00:00,,skipped
+C04,5,52148977966,job,seguro / imagen,,2026-12-27T18:01:15+00:00,2026-12-27T18:01:14+00:00,,skipped
+C04,5,52148977966,job,seguro / evidencias,,2026-12-27T18:01:17+00:00,2026-12-27T18:01:31+00:00,14.0,success
+C04,5,52148977966,paso,seguro / evidencias,Set up job,2026-12-27T18:01:18+00:00,2026-12-27T18:01:19+00:00,1.0,success
+C04,5,52148977966,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:01:19+00:00,2026-12-27T18:01:22+00:00,3.0,success
+C04,5,52148977966,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:01:22+00:00,2026-12-27T18:01:23+00:00,1.0,success
+C04,5,52148977966,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:01:23+00:00,2026-12-27T18:01:23+00:00,0.0,success
+C04,5,52148977966,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:01:23+00:00,2026-12-27T18:01:30+00:00,7.0,success
+C04,5,52148977966,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:01:30+00:00,2026-12-27T18:01:30+00:00,0.0,success
+C04,5,52148977966,paso,seguro / evidencias,Complete job,2026-12-27T18:01:30+00:00,2026-12-27T18:01:30+00:00,0.0,success
+C04,5,52148977966,job,seguro / puerta,,2026-12-27T18:01:15+00:00,2026-12-27T18:01:15+00:00,0.0,skipped
+C04,5,52148977966,job,seguro / dast,,2026-12-27T18:01:15+00:00,2026-12-27T18:01:15+00:00,0.0,skipped
+C04,4,52149173275,job,seguro / politica-ramas,,2026-12-27T18:01:49+00:00,2026-12-27T18:01:52+00:00,3.0,success
+C04,4,52149173275,paso,seguro / politica-ramas,Set up job,2026-12-27T18:01:50+00:00,2026-12-27T18:01:50+00:00,0.0,success
+C04,4,52149173275,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:01:50+00:00,2026-12-27T18:01:50+00:00,0.0,skipped
+C04,4,52149173275,paso,seguro / politica-ramas,Complete job,2026-12-27T18:01:50+00:00,2026-12-27T18:01:50+00:00,0.0,success
+C04,4,52149173275,job,seguro / plantilla,,2026-12-27T18:01:49+00:00,2026-12-27T18:01:51+00:00,2.0,success
+C04,4,52149173275,paso,seguro / plantilla,Set up job,2026-12-27T18:01:49+00:00,2026-12-27T18:01:49+00:00,0.0,success
+C04,4,52149173275,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:01:50+00:00,2026-12-27T18:01:50+00:00,0.0,success
+C04,4,52149173275,paso,seguro / plantilla,Complete job,2026-12-27T18:01:50+00:00,2026-12-27T18:01:50+00:00,0.0,success
+C04,4,52149173275,job,base,,2026-12-27T18:01:47+00:00,2026-12-27T18:01:46+00:00,,skipped
+C04,4,52149173275,job,seguro / sast,,2026-12-27T18:01:54+00:00,2026-12-27T18:02:19+00:00,25.0,success
+C04,4,52149173275,paso,seguro / sast,Set up job,2026-12-27T18:01:54+00:00,2026-12-27T18:01:55+00:00,1.0,success
+C04,4,52149173275,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:55+00:00,2026-12-27T18:01:56+00:00,1.0,success
+C04,4,52149173275,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:56+00:00,2026-12-27T18:01:57+00:00,1.0,success
+C04,4,52149173275,paso,seguro / sast,Semgrep,2026-12-27T18:01:57+00:00,2026-12-27T18:02:17+00:00,20.0,success
+C04,4,52149173275,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:02:17+00:00,2026-12-27T18:02:18+00:00,1.0,success
+C04,4,52149173275,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:18+00:00,2026-12-27T18:02:18+00:00,0.0,success
+C04,4,52149173275,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:18+00:00,2026-12-27T18:02:18+00:00,0.0,success
+C04,4,52149173275,paso,seguro / sast,Complete job,2026-12-27T18:02:18+00:00,2026-12-27T18:02:18+00:00,0.0,success
+C04,4,52149173275,job,seguro / dependencias,,2026-12-27T18:01:54+00:00,2026-12-27T18:02:35+00:00,41.0,success
+C04,4,52149173275,paso,seguro / dependencias,Set up job,2026-12-27T18:01:55+00:00,2026-12-27T18:01:56+00:00,1.0,success
+C04,4,52149173275,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:56+00:00,2026-12-27T18:01:58+00:00,2.0,success
+C04,4,52149173275,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:58+00:00,2026-12-27T18:01:59+00:00,1.0,success
+C04,4,52149173275,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:01:59+00:00,2026-12-27T18:01:59+00:00,0.0,success
+C04,4,52149173275,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:01:59+00:00,2026-12-27T18:02:04+00:00,5.0,success
+C04,4,52149173275,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:02:04+00:00,2026-12-27T18:02:04+00:00,0.0,skipped
+C04,4,52149173275,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:02:04+00:00,2026-12-27T18:02:04+00:00,0.0,success
+C04,4,52149173275,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:02:04+00:00,2026-12-27T18:02:17+00:00,13.0,success
+C04,4,52149173275,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:02:17+00:00,2026-12-27T18:02:17+00:00,0.0,skipped
+C04,4,52149173275,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:02:17+00:00,2026-12-27T18:02:17+00:00,0.0,success
+C04,4,52149173275,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:02:17+00:00,2026-12-27T18:02:19+00:00,2.0,success
+C04,4,52149173275,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:02:19+00:00,2026-12-27T18:02:19+00:00,0.0,success
+C04,4,52149173275,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:19+00:00,2026-12-27T18:02:19+00:00,0.0,success
+C04,4,52149173275,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:19+00:00,2026-12-27T18:02:19+00:00,0.0,success
+C04,4,52149173275,paso,seguro / dependencias,Complete job,2026-12-27T18:02:19+00:00,2026-12-27T18:02:19+00:00,0.0,success
+C04,4,52149173275,job,seguro / secretos,,2026-12-27T18:01:54+00:00,2026-12-27T18:02:02+00:00,8.0,success
+C04,4,52149173275,paso,seguro / secretos,Set up job,2026-12-27T18:01:54+00:00,2026-12-27T18:01:55+00:00,1.0,success
+C04,4,52149173275,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:55+00:00,2026-12-27T18:01:56+00:00,1.0,success
+C04,4,52149173275,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:01:56+00:00,2026-12-27T18:01:57+00:00,1.0,success
+C04,4,52149173275,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:01:57+00:00,2026-12-27T18:01:59+00:00,2.0,success
+C04,4,52149173275,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:01:59+00:00,2026-12-27T18:01:59+00:00,0.0,skipped
+C04,4,52149173275,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:01:59+00:00,2026-12-27T18:02:00+00:00,1.0,success
+C04,4,52149173275,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:00+00:00,2026-12-27T18:02:01+00:00,1.0,success
+C04,4,52149173275,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:01+00:00,2026-12-27T18:02:01+00:00,0.0,success
+C04,4,52149173275,paso,seguro / secretos,Complete job,2026-12-27T18:02:01+00:00,2026-12-27T18:02:01+00:00,0.0,success
+C04,4,52149173275,job,seguro / puerta-previa,,2026-12-27T18:02:38+00:00,2026-12-27T18:02:52+00:00,14.0,failure
+C04,4,52149173275,paso,seguro / puerta-previa,Set up job,2026-12-27T18:02:39+00:00,2026-12-27T18:02:41+00:00,2.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:41+00:00,2026-12-27T18:02:44+00:00,3.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:44+00:00,2026-12-27T18:02:45+00:00,1.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:02:45+00:00,2026-12-27T18:02:46+00:00,1.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:02:46+00:00,2026-12-27T18:02:47+00:00,1.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:02:47+00:00,2026-12-27T18:02:47+00:00,0.0,failure
+C04,4,52149173275,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:02:47+00:00,2026-12-27T18:02:47+00:00,0.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:02:47+00:00,2026-12-27T18:02:49+00:00,2.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:49+00:00,2026-12-27T18:02:49+00:00,0.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:02:49+00:00,2026-12-27T18:02:49+00:00,0.0,success
+C04,4,52149173275,paso,seguro / puerta-previa,Complete job,2026-12-27T18:02:49+00:00,2026-12-27T18:02:49+00:00,0.0,success
+C04,4,52149173275,job,seguro / node,,2026-12-27T18:02:53+00:00,2026-12-27T18:02:52+00:00,,skipped
+C04,4,52149173275,job,seguro / java,,2026-12-27T18:02:53+00:00,2026-12-27T18:02:52+00:00,,skipped
+C04,4,52149173275,job,seguro / resultado,,2026-12-27T18:02:55+00:00,2026-12-27T18:02:57+00:00,2.0,failure
+C04,4,52149173275,paso,seguro / resultado,Set up job,2026-12-27T18:02:56+00:00,2026-12-27T18:02:56+00:00,0.0,success
+C04,4,52149173275,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:02:56+00:00,2026-12-27T18:02:56+00:00,0.0,skipped
+C04,4,52149173275,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:02:56+00:00,2026-12-27T18:02:56+00:00,0.0,failure
+C04,4,52149173275,paso,seguro / resultado,Complete job,2026-12-27T18:02:56+00:00,2026-12-27T18:02:56+00:00,0.0,success
+C04,4,52149173275,job,seguro / imagen,,2026-12-27T18:02:53+00:00,2026-12-27T18:02:52+00:00,,skipped
+C04,4,52149173275,job,seguro / php,,2026-12-27T18:02:53+00:00,2026-12-27T18:02:52+00:00,,skipped
+C04,4,52149173275,job,seguro / evidencias,,2026-12-27T18:02:55+00:00,2026-12-27T18:03:09+00:00,14.0,success
+C04,4,52149173275,paso,seguro / evidencias,Set up job,2026-12-27T18:02:56+00:00,2026-12-27T18:02:57+00:00,1.0,success
+C04,4,52149173275,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:02:57+00:00,2026-12-27T18:02:58+00:00,1.0,success
+C04,4,52149173275,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:02:58+00:00,2026-12-27T18:03:00+00:00,2.0,success
+C04,4,52149173275,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:03:00+00:00,2026-12-27T18:03:00+00:00,0.0,success
+C04,4,52149173275,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:03:00+00:00,2026-12-27T18:03:07+00:00,7.0,success
+C04,4,52149173275,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:03:07+00:00,2026-12-27T18:03:07+00:00,0.0,success
+C04,4,52149173275,paso,seguro / evidencias,Complete job,2026-12-27T18:03:07+00:00,2026-12-27T18:03:07+00:00,0.0,success
+C04,4,52149173275,job,seguro / puerta,,2026-12-27T18:02:53+00:00,2026-12-27T18:02:52+00:00,,skipped
+C04,4,52149173275,job,seguro / dast,,2026-12-27T18:02:53+00:00,2026-12-27T18:02:53+00:00,0.0,skipped
+C04,6,52149389116,job,seguro / plantilla,,2026-12-27T18:03:32+00:00,2026-12-27T18:03:34+00:00,2.0,success
+C04,6,52149389116,paso,seguro / plantilla,Set up job,2026-12-27T18:03:33+00:00,2026-12-27T18:03:33+00:00,0.0,success
+C04,6,52149389116,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:03:33+00:00,2026-12-27T18:03:33+00:00,0.0,success
+C04,6,52149389116,paso,seguro / plantilla,Complete job,2026-12-27T18:03:33+00:00,2026-12-27T18:03:33+00:00,0.0,success
+C04,6,52149389116,job,seguro / politica-ramas,,2026-12-27T18:03:32+00:00,2026-12-27T18:03:35+00:00,3.0,success
+C04,6,52149389116,paso,seguro / politica-ramas,Set up job,2026-12-27T18:03:33+00:00,2026-12-27T18:03:33+00:00,0.0,success
+C04,6,52149389116,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:03:33+00:00,2026-12-27T18:03:33+00:00,0.0,skipped
+C04,6,52149389116,paso,seguro / politica-ramas,Complete job,2026-12-27T18:03:33+00:00,2026-12-27T18:03:33+00:00,0.0,success
+C04,6,52149389116,job,base,,2026-12-27T18:03:30+00:00,2026-12-27T18:03:30+00:00,0.0,skipped
+C04,6,52149389116,job,seguro / secretos,,2026-12-27T18:03:37+00:00,2026-12-27T18:03:45+00:00,8.0,success
+C04,6,52149389116,paso,seguro / secretos,Set up job,2026-12-27T18:03:37+00:00,2026-12-27T18:03:38+00:00,1.0,success
+C04,6,52149389116,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:38+00:00,2026-12-27T18:03:39+00:00,1.0,success
+C04,6,52149389116,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:39+00:00,2026-12-27T18:03:39+00:00,0.0,success
+C04,6,52149389116,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:03:39+00:00,2026-12-27T18:03:42+00:00,3.0,success
+C04,6,52149389116,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:03:42+00:00,2026-12-27T18:03:42+00:00,0.0,skipped
+C04,6,52149389116,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:03:42+00:00,2026-12-27T18:03:43+00:00,1.0,success
+C04,6,52149389116,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:43+00:00,2026-12-27T18:03:43+00:00,0.0,success
+C04,6,52149389116,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:43+00:00,2026-12-27T18:03:43+00:00,0.0,success
+C04,6,52149389116,paso,seguro / secretos,Complete job,2026-12-27T18:03:43+00:00,2026-12-27T18:03:43+00:00,0.0,success
+C04,6,52149389116,job,seguro / sast,,2026-12-27T18:03:37+00:00,2026-12-27T18:03:59+00:00,22.0,success
+C04,6,52149389116,paso,seguro / sast,Set up job,2026-12-27T18:03:37+00:00,2026-12-27T18:03:38+00:00,1.0,success
+C04,6,52149389116,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:38+00:00,2026-12-27T18:03:39+00:00,1.0,success
+C04,6,52149389116,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:39+00:00,2026-12-27T18:03:39+00:00,0.0,success
+C04,6,52149389116,paso,seguro / sast,Semgrep,2026-12-27T18:03:39+00:00,2026-12-27T18:03:56+00:00,17.0,success
+C04,6,52149389116,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:03:56+00:00,2026-12-27T18:03:57+00:00,1.0,success
+C04,6,52149389116,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:57+00:00,2026-12-27T18:03:57+00:00,0.0,success
+C04,6,52149389116,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:57+00:00,2026-12-27T18:03:57+00:00,0.0,success
+C04,6,52149389116,paso,seguro / sast,Complete job,2026-12-27T18:03:57+00:00,2026-12-27T18:03:57+00:00,0.0,success
+C04,6,52149389116,job,seguro / dependencias,,2026-12-27T18:03:37+00:00,2026-12-27T18:03:53+00:00,16.0,success
+C04,6,52149389116,paso,seguro / dependencias,Set up job,2026-12-27T18:03:38+00:00,2026-12-27T18:03:39+00:00,1.0,success
+C04,6,52149389116,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:39+00:00,2026-12-27T18:03:40+00:00,1.0,success
+C04,6,52149389116,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:40+00:00,2026-12-27T18:03:40+00:00,0.0,success
+C04,6,52149389116,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:03:40+00:00,2026-12-27T18:03:40+00:00,0.0,success
+C04,6,52149389116,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:03:40+00:00,2026-12-27T18:03:44+00:00,4.0,success
+C04,6,52149389116,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:03:44+00:00,2026-12-27T18:03:44+00:00,0.0,skipped
+C04,6,52149389116,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:03:44+00:00,2026-12-27T18:03:44+00:00,0.0,success
+C04,6,52149389116,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:03:44+00:00,2026-12-27T18:03:50+00:00,6.0,success
+C04,6,52149389116,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:03:50+00:00,2026-12-27T18:03:50+00:00,0.0,skipped
+C04,6,52149389116,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:03:50+00:00,2026-12-27T18:03:50+00:00,0.0,success
+C04,6,52149389116,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:03:50+00:00,2026-12-27T18:03:51+00:00,1.0,success
+C04,6,52149389116,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:03:51+00:00,2026-12-27T18:03:51+00:00,0.0,success
+C04,6,52149389116,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:51+00:00,2026-12-27T18:03:51+00:00,0.0,success
+C04,6,52149389116,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:03:51+00:00,2026-12-27T18:03:52+00:00,1.0,success
+C04,6,52149389116,paso,seguro / dependencias,Complete job,2026-12-27T18:03:52+00:00,2026-12-27T18:03:52+00:00,0.0,success
+C04,6,52149389116,job,seguro / puerta-previa,,2026-12-27T18:04:01+00:00,2026-12-27T18:04:08+00:00,7.0,failure
+C04,6,52149389116,paso,seguro / puerta-previa,Set up job,2026-12-27T18:04:02+00:00,2026-12-27T18:04:03+00:00,1.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:03+00:00,2026-12-27T18:04:04+00:00,1.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:04+00:00,2026-12-27T18:04:04+00:00,0.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:04:04+00:00,2026-12-27T18:04:05+00:00,1.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:04:05+00:00,2026-12-27T18:04:05+00:00,0.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:04:05+00:00,2026-12-27T18:04:05+00:00,0.0,failure
+C04,6,52149389116,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:04:05+00:00,2026-12-27T18:04:05+00:00,0.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:04:05+00:00,2026-12-27T18:04:06+00:00,1.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:06+00:00,2026-12-27T18:04:07+00:00,1.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:07+00:00,2026-12-27T18:04:07+00:00,0.0,success
+C04,6,52149389116,paso,seguro / puerta-previa,Complete job,2026-12-27T18:04:07+00:00,2026-12-27T18:04:07+00:00,0.0,success
+C04,6,52149389116,job,seguro / resultado,,2026-12-27T18:04:11+00:00,2026-12-27T18:04:13+00:00,2.0,failure
+C04,6,52149389116,paso,seguro / resultado,Set up job,2026-12-27T18:04:11+00:00,2026-12-27T18:04:12+00:00,1.0,success
+C04,6,52149389116,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:04:12+00:00,2026-12-27T18:04:12+00:00,0.0,skipped
+C04,6,52149389116,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:04:12+00:00,2026-12-27T18:04:12+00:00,0.0,failure
+C04,6,52149389116,paso,seguro / resultado,Complete job,2026-12-27T18:04:12+00:00,2026-12-27T18:04:12+00:00,0.0,success
+C04,6,52149389116,job,seguro / evidencias,,2026-12-27T18:04:12+00:00,2026-12-27T18:04:31+00:00,19.0,success
+C04,6,52149389116,paso,seguro / evidencias,Set up job,2026-12-27T18:04:13+00:00,2026-12-27T18:04:15+00:00,2.0,success
+C04,6,52149389116,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:04:15+00:00,2026-12-27T18:04:19+00:00,4.0,success
+C04,6,52149389116,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:04:19+00:00,2026-12-27T18:04:21+00:00,2.0,success
+C04,6,52149389116,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:04:21+00:00,2026-12-27T18:04:21+00:00,0.0,success
+C04,6,52149389116,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:04:21+00:00,2026-12-27T18:04:28+00:00,7.0,success
+C04,6,52149389116,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:04:28+00:00,2026-12-27T18:04:28+00:00,0.0,success
+C04,6,52149389116,paso,seguro / evidencias,Complete job,2026-12-27T18:04:28+00:00,2026-12-27T18:04:28+00:00,0.0,success
+C04,6,52149389116,job,seguro / java,,2026-12-27T18:04:09+00:00,2026-12-27T18:04:09+00:00,0.0,skipped
+C04,6,52149389116,job,seguro / imagen,,2026-12-27T18:04:09+00:00,2026-12-27T18:04:09+00:00,0.0,skipped
+C04,6,52149389116,job,seguro / node,,2026-12-27T18:04:09+00:00,2026-12-27T18:04:09+00:00,0.0,skipped
+C04,6,52149389116,job,seguro / php,,2026-12-27T18:04:09+00:00,2026-12-27T18:04:09+00:00,0.0,skipped
+C04,6,52149389116,job,seguro / puerta,,2026-12-27T18:04:09+00:00,2026-12-27T18:04:09+00:00,0.0,skipped
+C04,6,52149389116,job,seguro / dast,,2026-12-27T18:04:09+00:00,2026-12-27T18:04:09+00:00,0.0,skipped
+C04,3,52149534975,job,seguro / plantilla,,2026-12-27T18:04:43+00:00,2026-12-27T18:04:47+00:00,4.0,success
+C04,3,52149534975,paso,seguro / plantilla,Set up job,2026-12-27T18:04:44+00:00,2026-12-27T18:04:44+00:00,0.0,success
+C04,3,52149534975,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:04:44+00:00,2026-12-27T18:04:44+00:00,0.0,success
+C04,3,52149534975,paso,seguro / plantilla,Complete job,2026-12-27T18:04:45+00:00,2026-12-27T18:04:45+00:00,0.0,success
+C04,3,52149534975,job,seguro / politica-ramas,,2026-12-27T18:04:43+00:00,2026-12-27T18:04:46+00:00,3.0,success
+C04,3,52149534975,paso,seguro / politica-ramas,Set up job,2026-12-27T18:04:44+00:00,2026-12-27T18:04:44+00:00,0.0,success
+C04,3,52149534975,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:04:44+00:00,2026-12-27T18:04:44+00:00,0.0,skipped
+C04,3,52149534975,paso,seguro / politica-ramas,Complete job,2026-12-27T18:04:44+00:00,2026-12-27T18:04:44+00:00,0.0,success
+C04,3,52149534975,job,base,,2026-12-27T18:04:41+00:00,2026-12-27T18:04:40+00:00,,skipped
+C04,3,52149534975,job,seguro / secretos,,2026-12-27T18:04:49+00:00,2026-12-27T18:04:57+00:00,8.0,success
+C04,3,52149534975,paso,seguro / secretos,Set up job,2026-12-27T18:04:50+00:00,2026-12-27T18:04:51+00:00,1.0,success
+C04,3,52149534975,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:51+00:00,2026-12-27T18:04:52+00:00,1.0,success
+C04,3,52149534975,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:52+00:00,2026-12-27T18:04:52+00:00,0.0,success
+C04,3,52149534975,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:04:52+00:00,2026-12-27T18:04:54+00:00,2.0,success
+C04,3,52149534975,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:04:54+00:00,2026-12-27T18:04:54+00:00,0.0,skipped
+C04,3,52149534975,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:04:54+00:00,2026-12-27T18:04:55+00:00,1.0,success
+C04,3,52149534975,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:55+00:00,2026-12-27T18:04:55+00:00,0.0,success
+C04,3,52149534975,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:55+00:00,2026-12-27T18:04:55+00:00,0.0,success
+C04,3,52149534975,paso,seguro / secretos,Complete job,2026-12-27T18:04:55+00:00,2026-12-27T18:04:55+00:00,0.0,success
+C04,3,52149534975,job,seguro / sast,,2026-12-27T18:04:50+00:00,2026-12-27T18:05:16+00:00,26.0,success
+C04,3,52149534975,paso,seguro / sast,Set up job,2026-12-27T18:04:51+00:00,2026-12-27T18:04:52+00:00,1.0,success
+C04,3,52149534975,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:52+00:00,2026-12-27T18:04:53+00:00,1.0,success
+C04,3,52149534975,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:53+00:00,2026-12-27T18:04:54+00:00,1.0,success
+C04,3,52149534975,paso,seguro / sast,Semgrep,2026-12-27T18:04:54+00:00,2026-12-27T18:05:11+00:00,17.0,success
+C04,3,52149534975,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:05:11+00:00,2026-12-27T18:05:13+00:00,2.0,success
+C04,3,52149534975,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:13+00:00,2026-12-27T18:05:13+00:00,0.0,success
+C04,3,52149534975,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:13+00:00,2026-12-27T18:05:13+00:00,0.0,success
+C04,3,52149534975,paso,seguro / sast,Complete job,2026-12-27T18:05:13+00:00,2026-12-27T18:05:13+00:00,0.0,success
+C04,3,52149534975,job,seguro / dependencias,,2026-12-27T18:04:50+00:00,2026-12-27T18:05:12+00:00,22.0,success
+C04,3,52149534975,paso,seguro / dependencias,Set up job,2026-12-27T18:04:50+00:00,2026-12-27T18:04:51+00:00,1.0,success
+C04,3,52149534975,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:51+00:00,2026-12-27T18:04:52+00:00,1.0,success
+C04,3,52149534975,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:04:52+00:00,2026-12-27T18:04:53+00:00,1.0,success
+C04,3,52149534975,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:04:53+00:00,2026-12-27T18:04:53+00:00,0.0,success
+C04,3,52149534975,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:04:53+00:00,2026-12-27T18:04:56+00:00,3.0,success
+C04,3,52149534975,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:04:56+00:00,2026-12-27T18:04:56+00:00,0.0,skipped
+C04,3,52149534975,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:04:56+00:00,2026-12-27T18:04:56+00:00,0.0,success
+C04,3,52149534975,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:04:56+00:00,2026-12-27T18:05:09+00:00,13.0,success
+C04,3,52149534975,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:05:09+00:00,2026-12-27T18:05:09+00:00,0.0,skipped
+C04,3,52149534975,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:05:09+00:00,2026-12-27T18:05:09+00:00,0.0,success
+C04,3,52149534975,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:05:09+00:00,2026-12-27T18:05:10+00:00,1.0,success
+C04,3,52149534975,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:05:10+00:00,2026-12-27T18:05:10+00:00,0.0,success
+C04,3,52149534975,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:10+00:00,2026-12-27T18:05:10+00:00,0.0,success
+C04,3,52149534975,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:10+00:00,2026-12-27T18:05:10+00:00,0.0,success
+C04,3,52149534975,paso,seguro / dependencias,Complete job,2026-12-27T18:05:10+00:00,2026-12-27T18:05:10+00:00,0.0,success
+C04,3,52149534975,job,seguro / puerta-previa,,2026-12-27T18:05:18+00:00,2026-12-27T18:05:27+00:00,9.0,failure
+C04,3,52149534975,paso,seguro / puerta-previa,Set up job,2026-12-27T18:05:19+00:00,2026-12-27T18:05:20+00:00,1.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:20+00:00,2026-12-27T18:05:21+00:00,1.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:21+00:00,2026-12-27T18:05:22+00:00,1.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:05:22+00:00,2026-12-27T18:05:22+00:00,0.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:05:22+00:00,2026-12-27T18:05:23+00:00,1.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:05:23+00:00,2026-12-27T18:05:23+00:00,0.0,failure
+C04,3,52149534975,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:05:23+00:00,2026-12-27T18:05:23+00:00,0.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:05:23+00:00,2026-12-27T18:05:24+00:00,1.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:24+00:00,2026-12-27T18:05:24+00:00,0.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:05:24+00:00,2026-12-27T18:05:24+00:00,0.0,success
+C04,3,52149534975,paso,seguro / puerta-previa,Complete job,2026-12-27T18:05:24+00:00,2026-12-27T18:05:25+00:00,1.0,success
+C04,3,52149534975,job,seguro / node,,2026-12-27T18:05:27+00:00,2026-12-27T18:05:27+00:00,0.0,skipped
+C04,3,52149534975,job,seguro / resultado,,2026-12-27T18:05:29+00:00,2026-12-27T18:05:31+00:00,2.0,failure
+C04,3,52149534975,paso,seguro / resultado,Set up job,2026-12-27T18:05:30+00:00,2026-12-27T18:05:30+00:00,0.0,success
+C04,3,52149534975,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:05:30+00:00,2026-12-27T18:05:30+00:00,0.0,skipped
+C04,3,52149534975,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:05:30+00:00,2026-12-27T18:05:31+00:00,1.0,failure
+C04,3,52149534975,paso,seguro / resultado,Complete job,2026-12-27T18:05:31+00:00,2026-12-27T18:05:31+00:00,0.0,success
+C04,3,52149534975,job,seguro / java,,2026-12-27T18:05:27+00:00,2026-12-27T18:05:27+00:00,0.0,skipped
+C04,3,52149534975,job,seguro / evidencias,,2026-12-27T18:05:30+00:00,2026-12-27T18:05:49+00:00,19.0,success
+C04,3,52149534975,paso,seguro / evidencias,Set up job,2026-12-27T18:05:31+00:00,2026-12-27T18:05:34+00:00,3.0,success
+C04,3,52149534975,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:05:34+00:00,2026-12-27T18:05:37+00:00,3.0,success
+C04,3,52149534975,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:05:37+00:00,2026-12-27T18:05:39+00:00,2.0,success
+C04,3,52149534975,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:05:39+00:00,2026-12-27T18:05:39+00:00,0.0,success
+C04,3,52149534975,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:05:39+00:00,2026-12-27T18:05:46+00:00,7.0,success
+C04,3,52149534975,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:05:46+00:00,2026-12-27T18:05:47+00:00,1.0,success
+C04,3,52149534975,paso,seguro / evidencias,Complete job,2026-12-27T18:05:47+00:00,2026-12-27T18:05:47+00:00,0.0,success
+C04,3,52149534975,job,seguro / php,,2026-12-27T18:05:27+00:00,2026-12-27T18:05:27+00:00,0.0,skipped
+C04,3,52149534975,job,seguro / imagen,,2026-12-27T18:05:27+00:00,2026-12-27T18:05:27+00:00,0.0,skipped
+C04,3,52149534975,job,seguro / puerta,,2026-12-27T18:05:27+00:00,2026-12-27T18:05:27+00:00,0.0,skipped
+C04,3,52149534975,job,seguro / dast,,2026-12-27T18:05:27+00:00,2026-12-27T18:05:27+00:00,0.0,skipped
+C04,2,52149719195,job,seguro / plantilla,,2026-12-27T18:06:10+00:00,2026-12-27T18:06:15+00:00,5.0,success
+C04,2,52149719195,paso,seguro / plantilla,Set up job,2026-12-27T18:06:11+00:00,2026-12-27T18:06:11+00:00,0.0,success
+C04,2,52149719195,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:06:12+00:00,2026-12-27T18:06:12+00:00,0.0,success
+C04,2,52149719195,paso,seguro / plantilla,Complete job,2026-12-27T18:06:12+00:00,2026-12-27T18:06:13+00:00,1.0,success
+C04,2,52149719195,job,seguro / politica-ramas,,2026-12-27T18:06:10+00:00,2026-12-27T18:06:12+00:00,2.0,success
+C04,2,52149719195,paso,seguro / politica-ramas,Set up job,2026-12-27T18:06:11+00:00,2026-12-27T18:06:11+00:00,0.0,success
+C04,2,52149719195,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:06:11+00:00,2026-12-27T18:06:11+00:00,0.0,skipped
+C04,2,52149719195,paso,seguro / politica-ramas,Complete job,2026-12-27T18:06:11+00:00,2026-12-27T18:06:11+00:00,0.0,success
+C04,2,52149719195,job,base,,2026-12-27T18:06:08+00:00,2026-12-27T18:06:07+00:00,,skipped
+C04,2,52149719195,job,seguro / secretos,,2026-12-27T18:06:17+00:00,2026-12-27T18:06:25+00:00,8.0,success
+C04,2,52149719195,paso,seguro / secretos,Set up job,2026-12-27T18:06:18+00:00,2026-12-27T18:06:19+00:00,1.0,success
+C04,2,52149719195,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:19+00:00,2026-12-27T18:06:20+00:00,1.0,success
+C04,2,52149719195,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:20+00:00,2026-12-27T18:06:20+00:00,0.0,success
+C04,2,52149719195,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:06:20+00:00,2026-12-27T18:06:22+00:00,2.0,success
+C04,2,52149719195,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:06:22+00:00,2026-12-27T18:06:22+00:00,0.0,skipped
+C04,2,52149719195,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:06:22+00:00,2026-12-27T18:06:24+00:00,2.0,success
+C04,2,52149719195,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:24+00:00,2026-12-27T18:06:24+00:00,0.0,success
+C04,2,52149719195,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:24+00:00,2026-12-27T18:06:24+00:00,0.0,success
+C04,2,52149719195,paso,seguro / secretos,Complete job,2026-12-27T18:06:24+00:00,2026-12-27T18:06:24+00:00,0.0,success
+C04,2,52149719195,job,seguro / sast,,2026-12-27T18:06:18+00:00,2026-12-27T18:06:43+00:00,25.0,success
+C04,2,52149719195,paso,seguro / sast,Set up job,2026-12-27T18:06:19+00:00,2026-12-27T18:06:19+00:00,0.0,success
+C04,2,52149719195,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:19+00:00,2026-12-27T18:06:21+00:00,2.0,success
+C04,2,52149719195,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:21+00:00,2026-12-27T18:06:22+00:00,1.0,success
+C04,2,52149719195,paso,seguro / sast,Semgrep,2026-12-27T18:06:22+00:00,2026-12-27T18:06:39+00:00,17.0,success
+C04,2,52149719195,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:06:39+00:00,2026-12-27T18:06:41+00:00,2.0,success
+C04,2,52149719195,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:41+00:00,2026-12-27T18:06:41+00:00,0.0,success
+C04,2,52149719195,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:41+00:00,2026-12-27T18:06:41+00:00,0.0,success
+C04,2,52149719195,paso,seguro / sast,Complete job,2026-12-27T18:06:41+00:00,2026-12-27T18:06:41+00:00,0.0,success
+C04,2,52149719195,job,seguro / dependencias,,2026-12-27T18:06:18+00:00,2026-12-27T18:06:41+00:00,23.0,success
+C04,2,52149719195,paso,seguro / dependencias,Set up job,2026-12-27T18:06:18+00:00,2026-12-27T18:06:19+00:00,1.0,success
+C04,2,52149719195,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:19+00:00,2026-12-27T18:06:20+00:00,1.0,success
+C04,2,52149719195,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:20+00:00,2026-12-27T18:06:21+00:00,1.0,success
+C04,2,52149719195,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:06:21+00:00,2026-12-27T18:06:21+00:00,0.0,success
+C04,2,52149719195,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:06:21+00:00,2026-12-27T18:06:24+00:00,3.0,success
+C04,2,52149719195,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:06:24+00:00,2026-12-27T18:06:24+00:00,0.0,skipped
+C04,2,52149719195,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:06:24+00:00,2026-12-27T18:06:25+00:00,1.0,success
+C04,2,52149719195,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:06:25+00:00,2026-12-27T18:06:37+00:00,12.0,success
+C04,2,52149719195,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:06:37+00:00,2026-12-27T18:06:37+00:00,0.0,skipped
+C04,2,52149719195,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:06:37+00:00,2026-12-27T18:06:38+00:00,1.0,success
+C04,2,52149719195,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:06:38+00:00,2026-12-27T18:06:39+00:00,1.0,success
+C04,2,52149719195,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:06:39+00:00,2026-12-27T18:06:39+00:00,0.0,success
+C04,2,52149719195,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:39+00:00,2026-12-27T18:06:39+00:00,0.0,success
+C04,2,52149719195,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:39+00:00,2026-12-27T18:06:39+00:00,0.0,success
+C04,2,52149719195,paso,seguro / dependencias,Complete job,2026-12-27T18:06:39+00:00,2026-12-27T18:06:39+00:00,0.0,success
+C04,2,52149719195,job,seguro / puerta-previa,,2026-12-27T18:06:46+00:00,2026-12-27T18:06:55+00:00,9.0,failure
+C04,2,52149719195,paso,seguro / puerta-previa,Set up job,2026-12-27T18:06:46+00:00,2026-12-27T18:06:47+00:00,1.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:47+00:00,2026-12-27T18:06:48+00:00,1.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:48+00:00,2026-12-27T18:06:49+00:00,1.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:06:49+00:00,2026-12-27T18:06:50+00:00,1.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:06:50+00:00,2026-12-27T18:06:52+00:00,2.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:06:52+00:00,2026-12-27T18:06:52+00:00,0.0,failure
+C04,2,52149719195,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:06:52+00:00,2026-12-27T18:06:52+00:00,0.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:06:52+00:00,2026-12-27T18:06:53+00:00,1.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:53+00:00,2026-12-27T18:06:53+00:00,0.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:06:53+00:00,2026-12-27T18:06:54+00:00,1.0,success
+C04,2,52149719195,paso,seguro / puerta-previa,Complete job,2026-12-27T18:06:54+00:00,2026-12-27T18:06:54+00:00,0.0,success
+C04,2,52149719195,job,seguro / resultado,,2026-12-27T18:06:58+00:00,2026-12-27T18:07:01+00:00,3.0,failure
+C04,2,52149719195,paso,seguro / resultado,Set up job,2026-12-27T18:06:59+00:00,2026-12-27T18:06:59+00:00,0.0,success
+C04,2,52149719195,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:06:59+00:00,2026-12-27T18:06:59+00:00,0.0,skipped
+C04,2,52149719195,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:06:59+00:00,2026-12-27T18:06:59+00:00,0.0,failure
+C04,2,52149719195,paso,seguro / resultado,Complete job,2026-12-27T18:06:59+00:00,2026-12-27T18:06:59+00:00,0.0,success
+C04,2,52149719195,job,seguro / java,,2026-12-27T18:06:56+00:00,2026-12-27T18:06:55+00:00,,skipped
+C04,2,52149719195,job,seguro / node,,2026-12-27T18:06:56+00:00,2026-12-27T18:06:55+00:00,,skipped
+C04,2,52149719195,job,seguro / evidencias,,2026-12-27T18:06:58+00:00,2026-12-27T18:07:14+00:00,16.0,success
+C04,2,52149719195,paso,seguro / evidencias,Set up job,2026-12-27T18:06:59+00:00,2026-12-27T18:07:01+00:00,2.0,success
+C04,2,52149719195,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:07:01+00:00,2026-12-27T18:07:04+00:00,3.0,success
+C04,2,52149719195,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:07:04+00:00,2026-12-27T18:07:05+00:00,1.0,success
+C04,2,52149719195,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:07:05+00:00,2026-12-27T18:07:05+00:00,0.0,success
+C04,2,52149719195,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:07:05+00:00,2026-12-27T18:07:12+00:00,7.0,success
+C04,2,52149719195,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:07:12+00:00,2026-12-27T18:07:12+00:00,0.0,success
+C04,2,52149719195,paso,seguro / evidencias,Complete job,2026-12-27T18:07:12+00:00,2026-12-27T18:07:13+00:00,1.0,success
+C04,2,52149719195,job,seguro / imagen,,2026-12-27T18:06:56+00:00,2026-12-27T18:06:56+00:00,0.0,skipped
+C04,2,52149719195,job,seguro / php,,2026-12-27T18:06:56+00:00,2026-12-27T18:06:55+00:00,,skipped
+C04,2,52149719195,job,seguro / puerta,,2026-12-27T18:06:56+00:00,2026-12-27T18:06:56+00:00,0.0,skipped
+C04,2,52149719195,job,seguro / dast,,2026-12-27T18:06:56+00:00,2026-12-27T18:06:56+00:00,0.0,skipped
+C04,1,52149901429,job,seguro / plantilla,,2026-12-27T18:07:37+00:00,2026-12-27T18:07:42+00:00,5.0,success
+C04,1,52149901429,paso,seguro / plantilla,Set up job,2026-12-27T18:07:38+00:00,2026-12-27T18:07:38+00:00,0.0,success
+C04,1,52149901429,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:07:39+00:00,2026-12-27T18:07:39+00:00,0.0,success
+C04,1,52149901429,paso,seguro / plantilla,Complete job,2026-12-27T18:07:39+00:00,2026-12-27T18:07:39+00:00,0.0,success
+C04,1,52149901429,job,seguro / politica-ramas,,2026-12-27T18:07:37+00:00,2026-12-27T18:07:40+00:00,3.0,success
+C04,1,52149901429,paso,seguro / politica-ramas,Set up job,2026-12-27T18:07:38+00:00,2026-12-27T18:07:38+00:00,0.0,success
+C04,1,52149901429,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:07:38+00:00,2026-12-27T18:07:38+00:00,0.0,skipped
+C04,1,52149901429,paso,seguro / politica-ramas,Complete job,2026-12-27T18:07:38+00:00,2026-12-27T18:07:38+00:00,0.0,success
+C04,1,52149901429,job,base,,2026-12-27T18:07:35+00:00,2026-12-27T18:07:35+00:00,0.0,skipped
+C04,1,52149901429,job,seguro / dependencias,,2026-12-27T18:07:45+00:00,2026-12-27T18:08:06+00:00,21.0,success
+C04,1,52149901429,paso,seguro / dependencias,Set up job,2026-12-27T18:07:46+00:00,2026-12-27T18:07:47+00:00,1.0,success
+C04,1,52149901429,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:47+00:00,2026-12-27T18:07:48+00:00,1.0,success
+C04,1,52149901429,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:48+00:00,2026-12-27T18:07:49+00:00,1.0,success
+C04,1,52149901429,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:07:49+00:00,2026-12-27T18:07:49+00:00,0.0,success
+C04,1,52149901429,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:07:49+00:00,2026-12-27T18:07:55+00:00,6.0,success
+C04,1,52149901429,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:07:55+00:00,2026-12-27T18:07:55+00:00,0.0,skipped
+C04,1,52149901429,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:07:55+00:00,2026-12-27T18:07:55+00:00,0.0,success
+C04,1,52149901429,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:07:55+00:00,2026-12-27T18:08:01+00:00,6.0,success
+C04,1,52149901429,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:08:01+00:00,2026-12-27T18:08:01+00:00,0.0,skipped
+C04,1,52149901429,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:08:01+00:00,2026-12-27T18:08:01+00:00,0.0,success
+C04,1,52149901429,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:08:01+00:00,2026-12-27T18:08:03+00:00,2.0,success
+C04,1,52149901429,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:08:03+00:00,2026-12-27T18:08:03+00:00,0.0,success
+C04,1,52149901429,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:03+00:00,2026-12-27T18:08:03+00:00,0.0,success
+C04,1,52149901429,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:03+00:00,2026-12-27T18:08:03+00:00,0.0,success
+C04,1,52149901429,paso,seguro / dependencias,Complete job,2026-12-27T18:08:03+00:00,2026-12-27T18:08:03+00:00,0.0,success
+C04,1,52149901429,job,seguro / secretos,,2026-12-27T18:07:44+00:00,2026-12-27T18:07:53+00:00,9.0,success
+C04,1,52149901429,paso,seguro / secretos,Set up job,2026-12-27T18:07:45+00:00,2026-12-27T18:07:46+00:00,1.0,success
+C04,1,52149901429,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:46+00:00,2026-12-27T18:07:47+00:00,1.0,success
+C04,1,52149901429,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:47+00:00,2026-12-27T18:07:48+00:00,1.0,success
+C04,1,52149901429,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:07:48+00:00,2026-12-27T18:07:50+00:00,2.0,success
+C04,1,52149901429,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:07:50+00:00,2026-12-27T18:07:50+00:00,0.0,skipped
+C04,1,52149901429,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:07:50+00:00,2026-12-27T18:07:51+00:00,1.0,success
+C04,1,52149901429,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:51+00:00,2026-12-27T18:07:51+00:00,0.0,success
+C04,1,52149901429,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:51+00:00,2026-12-27T18:07:51+00:00,0.0,success
+C04,1,52149901429,paso,seguro / secretos,Complete job,2026-12-27T18:07:51+00:00,2026-12-27T18:07:51+00:00,0.0,success
+C04,1,52149901429,job,seguro / sast,,2026-12-27T18:07:44+00:00,2026-12-27T18:08:08+00:00,24.0,success
+C04,1,52149901429,paso,seguro / sast,Set up job,2026-12-27T18:07:45+00:00,2026-12-27T18:07:46+00:00,1.0,success
+C04,1,52149901429,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:46+00:00,2026-12-27T18:07:47+00:00,1.0,success
+C04,1,52149901429,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:07:47+00:00,2026-12-27T18:07:47+00:00,0.0,success
+C04,1,52149901429,paso,seguro / sast,Semgrep,2026-12-27T18:07:47+00:00,2026-12-27T18:08:05+00:00,18.0,success
+C04,1,52149901429,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:08:05+00:00,2026-12-27T18:08:06+00:00,1.0,success
+C04,1,52149901429,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:06+00:00,2026-12-27T18:08:06+00:00,0.0,success
+C04,1,52149901429,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:06+00:00,2026-12-27T18:08:07+00:00,1.0,success
+C04,1,52149901429,paso,seguro / sast,Complete job,2026-12-27T18:08:07+00:00,2026-12-27T18:08:07+00:00,0.0,success
+C04,1,52149901429,job,seguro / puerta-previa,,2026-12-27T18:08:11+00:00,2026-12-27T18:08:18+00:00,7.0,failure
+C04,1,52149901429,paso,seguro / puerta-previa,Set up job,2026-12-27T18:08:12+00:00,2026-12-27T18:08:12+00:00,0.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:12+00:00,2026-12-27T18:08:14+00:00,2.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:14+00:00,2026-12-27T18:08:14+00:00,0.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:08:14+00:00,2026-12-27T18:08:15+00:00,1.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:08:15+00:00,2026-12-27T18:08:16+00:00,1.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:08:16+00:00,2026-12-27T18:08:16+00:00,0.0,failure
+C04,1,52149901429,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:08:16+00:00,2026-12-27T18:08:16+00:00,0.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:08:16+00:00,2026-12-27T18:08:16+00:00,0.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:16+00:00,2026-12-27T18:08:17+00:00,1.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:08:17+00:00,2026-12-27T18:08:17+00:00,0.0,success
+C04,1,52149901429,paso,seguro / puerta-previa,Complete job,2026-12-27T18:08:17+00:00,2026-12-27T18:08:17+00:00,0.0,success
+C04,1,52149901429,job,seguro / node,,2026-12-27T18:08:19+00:00,2026-12-27T18:08:19+00:00,0.0,skipped
+C04,1,52149901429,job,seguro / resultado,,2026-12-27T18:08:21+00:00,2026-12-27T18:08:23+00:00,2.0,failure
+C04,1,52149901429,paso,seguro / resultado,Set up job,2026-12-27T18:08:22+00:00,2026-12-27T18:08:22+00:00,0.0,success
+C04,1,52149901429,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:08:22+00:00,2026-12-27T18:08:22+00:00,0.0,skipped
+C04,1,52149901429,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:08:22+00:00,2026-12-27T18:08:22+00:00,0.0,failure
+C04,1,52149901429,paso,seguro / resultado,Complete job,2026-12-27T18:08:22+00:00,2026-12-27T18:08:22+00:00,0.0,success
+C04,1,52149901429,job,seguro / php,,2026-12-27T18:08:19+00:00,2026-12-27T18:08:19+00:00,0.0,skipped
+C04,1,52149901429,job,seguro / evidencias,,2026-12-27T18:08:22+00:00,2026-12-27T18:08:38+00:00,16.0,success
+C04,1,52149901429,paso,seguro / evidencias,Set up job,2026-12-27T18:08:23+00:00,2026-12-27T18:08:24+00:00,1.0,success
+C04,1,52149901429,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:08:24+00:00,2026-12-27T18:08:26+00:00,2.0,success
+C04,1,52149901429,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:08:26+00:00,2026-12-27T18:08:28+00:00,2.0,success
+C04,1,52149901429,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:08:28+00:00,2026-12-27T18:08:28+00:00,0.0,success
+C04,1,52149901429,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:08:28+00:00,2026-12-27T18:08:35+00:00,7.0,success
+C04,1,52149901429,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:08:35+00:00,2026-12-27T18:08:35+00:00,0.0,success
+C04,1,52149901429,paso,seguro / evidencias,Complete job,2026-12-27T18:08:35+00:00,2026-12-27T18:08:35+00:00,0.0,success
+C04,1,52149901429,job,seguro / java,,2026-12-27T18:08:19+00:00,2026-12-27T18:08:19+00:00,0.0,skipped
+C04,1,52149901429,job,seguro / imagen,,2026-12-27T18:08:19+00:00,2026-12-27T18:08:19+00:00,0.0,skipped
+C04,1,52149901429,job,seguro / puerta,,2026-12-27T18:08:19+00:00,2026-12-27T18:08:19+00:00,0.0,skipped
+C04,1,52149901429,job,seguro / dast,,2026-12-27T18:08:19+00:00,2026-12-27T18:08:19+00:00,0.0,skipped
+C04,9,52150078054,job,seguro / plantilla,,2026-12-27T18:09:05+00:00,2026-12-27T18:09:09+00:00,4.0,success
+C04,9,52150078054,paso,seguro / plantilla,Set up job,2026-12-27T18:09:06+00:00,2026-12-27T18:09:06+00:00,0.0,success
+C04,9,52150078054,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:09:06+00:00,2026-12-27T18:09:07+00:00,1.0,success
+C04,9,52150078054,paso,seguro / plantilla,Complete job,2026-12-27T18:09:07+00:00,2026-12-27T18:09:07+00:00,0.0,success
+C04,9,52150078054,job,seguro / politica-ramas,,2026-12-27T18:09:05+00:00,2026-12-27T18:09:08+00:00,3.0,success
+C04,9,52150078054,paso,seguro / politica-ramas,Set up job,2026-12-27T18:09:06+00:00,2026-12-27T18:09:06+00:00,0.0,success
+C04,9,52150078054,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:09:06+00:00,2026-12-27T18:09:06+00:00,0.0,skipped
+C04,9,52150078054,paso,seguro / politica-ramas,Complete job,2026-12-27T18:09:06+00:00,2026-12-27T18:09:06+00:00,0.0,success
+C04,9,52150078054,job,base,,2026-12-27T18:09:02+00:00,2026-12-27T18:09:02+00:00,0.0,skipped
+C04,9,52150078054,job,seguro / dependencias,,2026-12-27T18:09:12+00:00,2026-12-27T18:09:33+00:00,21.0,success
+C04,9,52150078054,paso,seguro / dependencias,Set up job,2026-12-27T18:09:13+00:00,2026-12-27T18:09:13+00:00,0.0,success
+C04,9,52150078054,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:13+00:00,2026-12-27T18:09:14+00:00,1.0,success
+C04,9,52150078054,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:14+00:00,2026-12-27T18:09:15+00:00,1.0,success
+C04,9,52150078054,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:09:15+00:00,2026-12-27T18:09:15+00:00,0.0,success
+C04,9,52150078054,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:09:15+00:00,2026-12-27T18:09:18+00:00,3.0,success
+C04,9,52150078054,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:09:18+00:00,2026-12-27T18:09:18+00:00,0.0,skipped
+C04,9,52150078054,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:09:18+00:00,2026-12-27T18:09:18+00:00,0.0,success
+C04,9,52150078054,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:09:18+00:00,2026-12-27T18:09:30+00:00,12.0,success
+C04,9,52150078054,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:09:30+00:00,2026-12-27T18:09:30+00:00,0.0,skipped
+C04,9,52150078054,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:09:30+00:00,2026-12-27T18:09:30+00:00,0.0,success
+C04,9,52150078054,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:09:30+00:00,2026-12-27T18:09:31+00:00,1.0,success
+C04,9,52150078054,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:09:31+00:00,2026-12-27T18:09:31+00:00,0.0,success
+C04,9,52150078054,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:31+00:00,2026-12-27T18:09:31+00:00,0.0,success
+C04,9,52150078054,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:31+00:00,2026-12-27T18:09:31+00:00,0.0,success
+C04,9,52150078054,paso,seguro / dependencias,Complete job,2026-12-27T18:09:31+00:00,2026-12-27T18:09:31+00:00,0.0,success
+C04,9,52150078054,job,seguro / secretos,,2026-12-27T18:09:13+00:00,2026-12-27T18:09:29+00:00,16.0,success
+C04,9,52150078054,paso,seguro / secretos,Set up job,2026-12-27T18:09:14+00:00,2026-12-27T18:09:15+00:00,1.0,success
+C04,9,52150078054,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:15+00:00,2026-12-27T18:09:19+00:00,4.0,success
+C04,9,52150078054,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:19+00:00,2026-12-27T18:09:20+00:00,1.0,success
+C04,9,52150078054,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:09:20+00:00,2026-12-27T18:09:23+00:00,3.0,success
+C04,9,52150078054,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:09:23+00:00,2026-12-27T18:09:23+00:00,0.0,skipped
+C04,9,52150078054,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:09:23+00:00,2026-12-27T18:09:25+00:00,2.0,success
+C04,9,52150078054,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:25+00:00,2026-12-27T18:09:25+00:00,0.0,success
+C04,9,52150078054,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:25+00:00,2026-12-27T18:09:25+00:00,0.0,success
+C04,9,52150078054,paso,seguro / secretos,Complete job,2026-12-27T18:09:25+00:00,2026-12-27T18:09:25+00:00,0.0,success
+C04,9,52150078054,job,seguro / sast,,2026-12-27T18:09:12+00:00,2026-12-27T18:09:34+00:00,22.0,success
+C04,9,52150078054,paso,seguro / sast,Set up job,2026-12-27T18:09:13+00:00,2026-12-27T18:09:13+00:00,0.0,success
+C04,9,52150078054,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:13+00:00,2026-12-27T18:09:14+00:00,1.0,success
+C04,9,52150078054,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:14+00:00,2026-12-27T18:09:15+00:00,1.0,success
+C04,9,52150078054,paso,seguro / sast,Semgrep,2026-12-27T18:09:15+00:00,2026-12-27T18:09:31+00:00,16.0,success
+C04,9,52150078054,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:09:31+00:00,2026-12-27T18:09:32+00:00,1.0,success
+C04,9,52150078054,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:32+00:00,2026-12-27T18:09:32+00:00,0.0,success
+C04,9,52150078054,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:32+00:00,2026-12-27T18:09:33+00:00,1.0,success
+C04,9,52150078054,paso,seguro / sast,Complete job,2026-12-27T18:09:33+00:00,2026-12-27T18:09:33+00:00,0.0,success
+C04,9,52150078054,job,seguro / puerta-previa,,2026-12-27T18:09:37+00:00,2026-12-27T18:09:46+00:00,9.0,failure
+C04,9,52150078054,paso,seguro / puerta-previa,Set up job,2026-12-27T18:09:38+00:00,2026-12-27T18:09:39+00:00,1.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:39+00:00,2026-12-27T18:09:40+00:00,1.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:40+00:00,2026-12-27T18:09:40+00:00,0.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:09:40+00:00,2026-12-27T18:09:41+00:00,1.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:09:41+00:00,2026-12-27T18:09:43+00:00,2.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:09:43+00:00,2026-12-27T18:09:43+00:00,0.0,failure
+C04,9,52150078054,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:09:43+00:00,2026-12-27T18:09:43+00:00,0.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:09:43+00:00,2026-12-27T18:09:44+00:00,1.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:44+00:00,2026-12-27T18:09:44+00:00,0.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:09:44+00:00,2026-12-27T18:09:44+00:00,0.0,success
+C04,9,52150078054,paso,seguro / puerta-previa,Complete job,2026-12-27T18:09:44+00:00,2026-12-27T18:09:44+00:00,0.0,success
+C04,9,52150078054,job,seguro / node,,2026-12-27T18:09:47+00:00,2026-12-27T18:09:47+00:00,0.0,skipped
+C04,9,52150078054,job,seguro / php,,2026-12-27T18:09:47+00:00,2026-12-27T18:09:47+00:00,0.0,skipped
+C04,9,52150078054,job,seguro / resultado,,2026-12-27T18:09:50+00:00,2026-12-27T18:09:54+00:00,4.0,failure
+C04,9,52150078054,paso,seguro / resultado,Set up job,2026-12-27T18:09:51+00:00,2026-12-27T18:09:51+00:00,0.0,success
+C04,9,52150078054,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:09:51+00:00,2026-12-27T18:09:51+00:00,0.0,skipped
+C04,9,52150078054,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:09:51+00:00,2026-12-27T18:09:51+00:00,0.0,failure
+C04,9,52150078054,paso,seguro / resultado,Complete job,2026-12-27T18:09:51+00:00,2026-12-27T18:09:51+00:00,0.0,success
+C04,9,52150078054,job,seguro / imagen,,2026-12-27T18:09:47+00:00,2026-12-27T18:09:47+00:00,0.0,skipped
+C04,9,52150078054,job,seguro / evidencias,,2026-12-27T18:09:50+00:00,2026-12-27T18:10:03+00:00,13.0,success
+C04,9,52150078054,paso,seguro / evidencias,Set up job,2026-12-27T18:09:50+00:00,2026-12-27T18:09:51+00:00,1.0,success
+C04,9,52150078054,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:09:51+00:00,2026-12-27T18:09:52+00:00,1.0,success
+C04,9,52150078054,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:09:52+00:00,2026-12-27T18:09:53+00:00,1.0,success
+C04,9,52150078054,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:09:53+00:00,2026-12-27T18:09:54+00:00,1.0,success
+C04,9,52150078054,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:09:54+00:00,2026-12-27T18:10:01+00:00,7.0,success
+C04,9,52150078054,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:10:01+00:00,2026-12-27T18:10:01+00:00,0.0,success
+C04,9,52150078054,paso,seguro / evidencias,Complete job,2026-12-27T18:10:01+00:00,2026-12-27T18:10:01+00:00,0.0,success
+C04,9,52150078054,job,seguro / java,,2026-12-27T18:09:47+00:00,2026-12-27T18:09:47+00:00,0.0,skipped
+C04,9,52150078054,job,seguro / puerta,,2026-12-27T18:09:47+00:00,2026-12-27T18:09:47+00:00,0.0,skipped
+C04,9,52150078054,job,seguro / dast,,2026-12-27T18:09:47+00:00,2026-12-27T18:09:47+00:00,0.0,skipped
+C04,8,52150225811,job,seguro / politica-ramas,,2026-12-27T18:10:15+00:00,2026-12-27T18:10:18+00:00,3.0,success
+C04,8,52150225811,paso,seguro / politica-ramas,Set up job,2026-12-27T18:10:16+00:00,2026-12-27T18:10:16+00:00,0.0,success
+C04,8,52150225811,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:10:16+00:00,2026-12-27T18:10:16+00:00,0.0,skipped
+C04,8,52150225811,paso,seguro / politica-ramas,Complete job,2026-12-27T18:10:16+00:00,2026-12-27T18:10:16+00:00,0.0,success
+C04,8,52150225811,job,seguro / plantilla,,2026-12-27T18:10:16+00:00,2026-12-27T18:10:19+00:00,3.0,success
+C04,8,52150225811,paso,seguro / plantilla,Set up job,2026-12-27T18:10:16+00:00,2026-12-27T18:10:16+00:00,0.0,success
+C04,8,52150225811,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:10:17+00:00,2026-12-27T18:10:17+00:00,0.0,success
+C04,8,52150225811,paso,seguro / plantilla,Complete job,2026-12-27T18:10:17+00:00,2026-12-27T18:10:17+00:00,0.0,success
+C04,8,52150225811,job,base,,2026-12-27T18:10:13+00:00,2026-12-27T18:10:13+00:00,0.0,skipped
+C04,8,52150225811,job,seguro / secretos,,2026-12-27T18:10:22+00:00,2026-12-27T18:10:34+00:00,12.0,success
+C04,8,52150225811,paso,seguro / secretos,Set up job,2026-12-27T18:10:23+00:00,2026-12-27T18:10:24+00:00,1.0,success
+C04,8,52150225811,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:24+00:00,2026-12-27T18:10:25+00:00,1.0,success
+C04,8,52150225811,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:25+00:00,2026-12-27T18:10:26+00:00,1.0,success
+C04,8,52150225811,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:10:26+00:00,2026-12-27T18:10:29+00:00,3.0,success
+C04,8,52150225811,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:10:29+00:00,2026-12-27T18:10:29+00:00,0.0,skipped
+C04,8,52150225811,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:10:29+00:00,2026-12-27T18:10:31+00:00,2.0,success
+C04,8,52150225811,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:31+00:00,2026-12-27T18:10:31+00:00,0.0,success
+C04,8,52150225811,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:31+00:00,2026-12-27T18:10:31+00:00,0.0,success
+C04,8,52150225811,paso,seguro / secretos,Complete job,2026-12-27T18:10:31+00:00,2026-12-27T18:10:31+00:00,0.0,success
+C04,8,52150225811,job,seguro / sast,,2026-12-27T18:10:22+00:00,2026-12-27T18:10:44+00:00,22.0,success
+C04,8,52150225811,paso,seguro / sast,Set up job,2026-12-27T18:10:22+00:00,2026-12-27T18:10:23+00:00,1.0,success
+C04,8,52150225811,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:23+00:00,2026-12-27T18:10:24+00:00,1.0,success
+C04,8,52150225811,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:24+00:00,2026-12-27T18:10:25+00:00,1.0,success
+C04,8,52150225811,paso,seguro / sast,Semgrep,2026-12-27T18:10:25+00:00,2026-12-27T18:10:41+00:00,16.0,success
+C04,8,52150225811,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:10:41+00:00,2026-12-27T18:10:42+00:00,1.0,success
+C04,8,52150225811,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:42+00:00,2026-12-27T18:10:42+00:00,0.0,success
+C04,8,52150225811,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:42+00:00,2026-12-27T18:10:42+00:00,0.0,success
+C04,8,52150225811,paso,seguro / sast,Complete job,2026-12-27T18:10:42+00:00,2026-12-27T18:10:42+00:00,0.0,success
+C04,8,52150225811,job,seguro / dependencias,,2026-12-27T18:10:23+00:00,2026-12-27T18:10:48+00:00,25.0,success
+C04,8,52150225811,paso,seguro / dependencias,Set up job,2026-12-27T18:10:24+00:00,2026-12-27T18:10:25+00:00,1.0,success
+C04,8,52150225811,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:25+00:00,2026-12-27T18:10:28+00:00,3.0,success
+C04,8,52150225811,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:28+00:00,2026-12-27T18:10:29+00:00,1.0,success
+C04,8,52150225811,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:10:29+00:00,2026-12-27T18:10:29+00:00,0.0,success
+C04,8,52150225811,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:10:29+00:00,2026-12-27T18:10:34+00:00,5.0,success
+C04,8,52150225811,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:10:34+00:00,2026-12-27T18:10:34+00:00,0.0,skipped
+C04,8,52150225811,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:10:34+00:00,2026-12-27T18:10:34+00:00,0.0,success
+C04,8,52150225811,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:10:34+00:00,2026-12-27T18:10:43+00:00,9.0,success
+C04,8,52150225811,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:10:43+00:00,2026-12-27T18:10:43+00:00,0.0,skipped
+C04,8,52150225811,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:10:43+00:00,2026-12-27T18:10:43+00:00,0.0,success
+C04,8,52150225811,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:10:43+00:00,2026-12-27T18:10:45+00:00,2.0,success
+C04,8,52150225811,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:10:45+00:00,2026-12-27T18:10:45+00:00,0.0,success
+C04,8,52150225811,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:45+00:00,2026-12-27T18:10:45+00:00,0.0,success
+C04,8,52150225811,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:45+00:00,2026-12-27T18:10:45+00:00,0.0,success
+C04,8,52150225811,paso,seguro / dependencias,Complete job,2026-12-27T18:10:45+00:00,2026-12-27T18:10:45+00:00,0.0,success
+C04,8,52150225811,job,seguro / puerta-previa,,2026-12-27T18:10:51+00:00,2026-12-27T18:10:59+00:00,8.0,failure
+C04,8,52150225811,paso,seguro / puerta-previa,Set up job,2026-12-27T18:10:52+00:00,2026-12-27T18:10:53+00:00,1.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:53+00:00,2026-12-27T18:10:54+00:00,1.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:54+00:00,2026-12-27T18:10:54+00:00,0.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:10:54+00:00,2026-12-27T18:10:55+00:00,1.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:10:55+00:00,2026-12-27T18:10:55+00:00,0.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:10:55+00:00,2026-12-27T18:10:55+00:00,0.0,failure
+C04,8,52150225811,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:10:55+00:00,2026-12-27T18:10:55+00:00,0.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:10:55+00:00,2026-12-27T18:10:56+00:00,1.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:56+00:00,2026-12-27T18:10:56+00:00,0.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:10:56+00:00,2026-12-27T18:10:57+00:00,1.0,success
+C04,8,52150225811,paso,seguro / puerta-previa,Complete job,2026-12-27T18:10:57+00:00,2026-12-27T18:10:57+00:00,0.0,success
+C04,8,52150225811,job,seguro / node,,2026-12-27T18:10:59+00:00,2026-12-27T18:10:59+00:00,0.0,skipped
+C04,8,52150225811,job,seguro / resultado,,2026-12-27T18:11:02+00:00,2026-12-27T18:11:06+00:00,4.0,failure
+C04,8,52150225811,paso,seguro / resultado,Set up job,2026-12-27T18:11:03+00:00,2026-12-27T18:11:03+00:00,0.0,success
+C04,8,52150225811,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:11:03+00:00,2026-12-27T18:11:04+00:00,1.0,skipped
+C04,8,52150225811,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:11:04+00:00,2026-12-27T18:11:04+00:00,0.0,failure
+C04,8,52150225811,paso,seguro / resultado,Complete job,2026-12-27T18:11:04+00:00,2026-12-27T18:11:04+00:00,0.0,success
+C04,8,52150225811,job,seguro / java,,2026-12-27T18:10:59+00:00,2026-12-27T18:10:59+00:00,0.0,skipped
+C04,8,52150225811,job,seguro / php,,2026-12-27T18:10:59+00:00,2026-12-27T18:10:59+00:00,0.0,skipped
+C04,8,52150225811,job,seguro / evidencias,,2026-12-27T18:11:03+00:00,2026-12-27T18:11:22+00:00,19.0,success
+C04,8,52150225811,paso,seguro / evidencias,Set up job,2026-12-27T18:11:03+00:00,2026-12-27T18:11:06+00:00,3.0,success
+C04,8,52150225811,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:11:06+00:00,2026-12-27T18:11:11+00:00,5.0,success
+C04,8,52150225811,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:11:11+00:00,2026-12-27T18:11:13+00:00,2.0,success
+C04,8,52150225811,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:11:13+00:00,2026-12-27T18:11:13+00:00,0.0,success
+C04,8,52150225811,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:11:13+00:00,2026-12-27T18:11:20+00:00,7.0,success
+C04,8,52150225811,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:11:20+00:00,2026-12-27T18:11:20+00:00,0.0,success
+C04,8,52150225811,paso,seguro / evidencias,Complete job,2026-12-27T18:11:20+00:00,2026-12-27T18:11:20+00:00,0.0,success
+C04,8,52150225811,job,seguro / puerta,,2026-12-27T18:11:00+00:00,2026-12-27T18:10:59+00:00,,skipped
+C04,8,52150225811,job,seguro / imagen,,2026-12-27T18:11:00+00:00,2026-12-27T18:10:59+00:00,,skipped
+C04,8,52150225811,job,seguro / dast,,2026-12-27T18:11:00+00:00,2026-12-27T18:10:59+00:00,,skipped
+C04,7,52150411227,job,seguro / plantilla,,2026-12-27T18:11:42+00:00,2026-12-27T18:11:47+00:00,5.0,success
+C04,7,52150411227,paso,seguro / plantilla,Set up job,2026-12-27T18:11:43+00:00,2026-12-27T18:11:43+00:00,0.0,success
+C04,7,52150411227,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:11:44+00:00,2026-12-27T18:11:44+00:00,0.0,success
+C04,7,52150411227,paso,seguro / plantilla,Complete job,2026-12-27T18:11:44+00:00,2026-12-27T18:11:44+00:00,0.0,success
+C04,7,52150411227,job,seguro / politica-ramas,,2026-12-27T18:11:42+00:00,2026-12-27T18:11:44+00:00,2.0,success
+C04,7,52150411227,paso,seguro / politica-ramas,Set up job,2026-12-27T18:11:42+00:00,2026-12-27T18:11:43+00:00,1.0,success
+C04,7,52150411227,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:11:43+00:00,2026-12-27T18:11:43+00:00,0.0,skipped
+C04,7,52150411227,paso,seguro / politica-ramas,Complete job,2026-12-27T18:11:43+00:00,2026-12-27T18:11:43+00:00,0.0,success
+C04,7,52150411227,job,base,,2026-12-27T18:11:40+00:00,2026-12-27T18:11:39+00:00,,skipped
+C04,7,52150411227,job,seguro / dependencias,,2026-12-27T18:11:49+00:00,2026-12-27T18:12:07+00:00,18.0,success
+C04,7,52150411227,paso,seguro / dependencias,Set up job,2026-12-27T18:11:50+00:00,2026-12-27T18:11:51+00:00,1.0,success
+C04,7,52150411227,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:51+00:00,2026-12-27T18:11:52+00:00,1.0,success
+C04,7,52150411227,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:52+00:00,2026-12-27T18:11:53+00:00,1.0,success
+C04,7,52150411227,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:11:53+00:00,2026-12-27T18:11:53+00:00,0.0,success
+C04,7,52150411227,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:11:53+00:00,2026-12-27T18:11:57+00:00,4.0,success
+C04,7,52150411227,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:11:57+00:00,2026-12-27T18:11:57+00:00,0.0,skipped
+C04,7,52150411227,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:11:57+00:00,2026-12-27T18:11:57+00:00,0.0,success
+C04,7,52150411227,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:11:57+00:00,2026-12-27T18:12:03+00:00,6.0,success
+C04,7,52150411227,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:12:03+00:00,2026-12-27T18:12:03+00:00,0.0,skipped
+C04,7,52150411227,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:12:03+00:00,2026-12-27T18:12:03+00:00,0.0,success
+C04,7,52150411227,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:12:03+00:00,2026-12-27T18:12:04+00:00,1.0,success
+C04,7,52150411227,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:12:04+00:00,2026-12-27T18:12:05+00:00,1.0,success
+C04,7,52150411227,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:05+00:00,2026-12-27T18:12:05+00:00,0.0,success
+C04,7,52150411227,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:05+00:00,2026-12-27T18:12:05+00:00,0.0,success
+C04,7,52150411227,paso,seguro / dependencias,Complete job,2026-12-27T18:12:05+00:00,2026-12-27T18:12:05+00:00,0.0,success
+C04,7,52150411227,job,seguro / secretos,,2026-12-27T18:11:49+00:00,2026-12-27T18:11:57+00:00,8.0,success
+C04,7,52150411227,paso,seguro / secretos,Set up job,2026-12-27T18:11:50+00:00,2026-12-27T18:11:51+00:00,1.0,success
+C04,7,52150411227,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:51+00:00,2026-12-27T18:11:52+00:00,1.0,success
+C04,7,52150411227,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:52+00:00,2026-12-27T18:11:53+00:00,1.0,success
+C04,7,52150411227,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:11:53+00:00,2026-12-27T18:11:54+00:00,1.0,success
+C04,7,52150411227,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:11:54+00:00,2026-12-27T18:11:54+00:00,0.0,skipped
+C04,7,52150411227,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:11:54+00:00,2026-12-27T18:11:55+00:00,1.0,success
+C04,7,52150411227,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:55+00:00,2026-12-27T18:11:56+00:00,1.0,success
+C04,7,52150411227,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:56+00:00,2026-12-27T18:11:56+00:00,0.0,success
+C04,7,52150411227,paso,seguro / secretos,Complete job,2026-12-27T18:11:56+00:00,2026-12-27T18:11:56+00:00,0.0,success
+C04,7,52150411227,job,seguro / sast,,2026-12-27T18:11:50+00:00,2026-12-27T18:12:19+00:00,29.0,success
+C04,7,52150411227,paso,seguro / sast,Set up job,2026-12-27T18:11:51+00:00,2026-12-27T18:11:52+00:00,1.0,success
+C04,7,52150411227,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:52+00:00,2026-12-27T18:11:53+00:00,1.0,success
+C04,7,52150411227,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:11:53+00:00,2026-12-27T18:11:54+00:00,1.0,success
+C04,7,52150411227,paso,seguro / sast,Semgrep,2026-12-27T18:11:54+00:00,2026-12-27T18:12:14+00:00,20.0,success
+C04,7,52150411227,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:12:14+00:00,2026-12-27T18:12:15+00:00,1.0,success
+C04,7,52150411227,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:15+00:00,2026-12-27T18:12:15+00:00,0.0,success
+C04,7,52150411227,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:15+00:00,2026-12-27T18:12:16+00:00,1.0,success
+C04,7,52150411227,paso,seguro / sast,Complete job,2026-12-27T18:12:16+00:00,2026-12-27T18:12:16+00:00,0.0,success
+C04,7,52150411227,job,seguro / puerta-previa,,2026-12-27T18:12:21+00:00,2026-12-27T18:12:29+00:00,8.0,failure
+C04,7,52150411227,paso,seguro / puerta-previa,Set up job,2026-12-27T18:12:22+00:00,2026-12-27T18:12:23+00:00,1.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:23+00:00,2026-12-27T18:12:24+00:00,1.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:24+00:00,2026-12-27T18:12:24+00:00,0.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:12:24+00:00,2026-12-27T18:12:25+00:00,1.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:12:25+00:00,2026-12-27T18:12:25+00:00,0.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:12:25+00:00,2026-12-27T18:12:25+00:00,0.0,failure
+C04,7,52150411227,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:12:25+00:00,2026-12-27T18:12:25+00:00,0.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:12:25+00:00,2026-12-27T18:12:26+00:00,1.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:26+00:00,2026-12-27T18:12:26+00:00,0.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:12:26+00:00,2026-12-27T18:12:27+00:00,1.0,success
+C04,7,52150411227,paso,seguro / puerta-previa,Complete job,2026-12-27T18:12:27+00:00,2026-12-27T18:12:27+00:00,0.0,success
+C04,7,52150411227,job,seguro / resultado,,2026-12-27T18:12:32+00:00,2026-12-27T18:12:36+00:00,4.0,failure
+C04,7,52150411227,paso,seguro / resultado,Set up job,2026-12-27T18:12:33+00:00,2026-12-27T18:12:33+00:00,0.0,success
+C04,7,52150411227,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:12:33+00:00,2026-12-27T18:12:33+00:00,0.0,skipped
+C04,7,52150411227,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:12:33+00:00,2026-12-27T18:12:33+00:00,0.0,failure
+C04,7,52150411227,paso,seguro / resultado,Complete job,2026-12-27T18:12:33+00:00,2026-12-27T18:12:33+00:00,0.0,success
+C04,7,52150411227,job,seguro / java,,2026-12-27T18:12:29+00:00,2026-12-27T18:12:29+00:00,0.0,skipped
+C04,7,52150411227,job,seguro / php,,2026-12-27T18:12:29+00:00,2026-12-27T18:12:29+00:00,0.0,skipped
+C04,7,52150411227,job,seguro / imagen,,2026-12-27T18:12:29+00:00,2026-12-27T18:12:29+00:00,0.0,skipped
+C04,7,52150411227,job,seguro / evidencias,,2026-12-27T18:12:32+00:00,2026-12-27T18:12:46+00:00,14.0,success
+C04,7,52150411227,paso,seguro / evidencias,Set up job,2026-12-27T18:12:33+00:00,2026-12-27T18:12:34+00:00,1.0,success
+C04,7,52150411227,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:12:34+00:00,2026-12-27T18:12:35+00:00,1.0,success
+C04,7,52150411227,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:12:35+00:00,2026-12-27T18:12:36+00:00,1.0,success
+C04,7,52150411227,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:12:36+00:00,2026-12-27T18:12:37+00:00,1.0,success
+C04,7,52150411227,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:12:37+00:00,2026-12-27T18:12:44+00:00,7.0,success
+C04,7,52150411227,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:12:44+00:00,2026-12-27T18:12:44+00:00,0.0,success
+C04,7,52150411227,paso,seguro / evidencias,Complete job,2026-12-27T18:12:44+00:00,2026-12-27T18:12:44+00:00,0.0,success
+C04,7,52150411227,job,seguro / node,,2026-12-27T18:12:29+00:00,2026-12-27T18:12:29+00:00,0.0,skipped
+C04,7,52150411227,job,seguro / puerta,,2026-12-27T18:12:29+00:00,2026-12-27T18:12:29+00:00,0.0,skipped
+C04,7,52150411227,job,seguro / dast,,2026-12-27T18:12:29+00:00,2026-12-27T18:12:29+00:00,0.0,skipped
+C04,10,52150588816,job,seguro / politica-ramas,,2026-12-27T18:13:09+00:00,2026-12-27T18:13:11+00:00,2.0,success
+C04,10,52150588816,paso,seguro / politica-ramas,Set up job,2026-12-27T18:13:10+00:00,2026-12-27T18:13:10+00:00,0.0,success
+C04,10,52150588816,paso,seguro / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T18:13:10+00:00,2026-12-27T18:13:10+00:00,0.0,skipped
+C04,10,52150588816,paso,seguro / politica-ramas,Complete job,2026-12-27T18:13:10+00:00,2026-12-27T18:13:10+00:00,0.0,success
+C04,10,52150588816,job,seguro / plantilla,,2026-12-27T18:13:10+00:00,2026-12-27T18:13:14+00:00,4.0,success
+C04,10,52150588816,paso,seguro / plantilla,Set up job,2026-12-27T18:13:11+00:00,2026-12-27T18:13:11+00:00,0.0,success
+C04,10,52150588816,paso,seguro / plantilla,"Run import base64, json, os, urllib.request",2026-12-27T18:13:11+00:00,2026-12-27T18:13:12+00:00,1.0,success
+C04,10,52150588816,paso,seguro / plantilla,Complete job,2026-12-27T18:13:12+00:00,2026-12-27T18:13:12+00:00,0.0,success
+C04,10,52150588816,job,base,,2026-12-27T18:13:07+00:00,2026-12-27T18:13:06+00:00,,skipped
+C04,10,52150588816,job,seguro / sast,,2026-12-27T18:13:17+00:00,2026-12-27T18:13:43+00:00,26.0,success
+C04,10,52150588816,paso,seguro / sast,Set up job,2026-12-27T18:13:18+00:00,2026-12-27T18:13:19+00:00,1.0,success
+C04,10,52150588816,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:19+00:00,2026-12-27T18:13:21+00:00,2.0,success
+C04,10,52150588816,paso,seguro / sast,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:21+00:00,2026-12-27T18:13:21+00:00,0.0,success
+C04,10,52150588816,paso,seguro / sast,Semgrep,2026-12-27T18:13:21+00:00,2026-12-27T18:13:38+00:00,17.0,success
+C04,10,52150588816,paso,seguro / sast,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:13:38+00:00,2026-12-27T18:13:40+00:00,2.0,success
+C04,10,52150588816,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:40+00:00,2026-12-27T18:13:40+00:00,0.0,success
+C04,10,52150588816,paso,seguro / sast,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:40+00:00,2026-12-27T18:13:40+00:00,0.0,success
+C04,10,52150588816,paso,seguro / sast,Complete job,2026-12-27T18:13:40+00:00,2026-12-27T18:13:40+00:00,0.0,success
+C04,10,52150588816,job,seguro / secretos,,2026-12-27T18:13:18+00:00,2026-12-27T18:13:30+00:00,12.0,success
+C04,10,52150588816,paso,seguro / secretos,Set up job,2026-12-27T18:13:18+00:00,2026-12-27T18:13:20+00:00,2.0,success
+C04,10,52150588816,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:20+00:00,2026-12-27T18:13:23+00:00,3.0,success
+C04,10,52150588816,paso,seguro / secretos,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:23+00:00,2026-12-27T18:13:23+00:00,0.0,success
+C04,10,52150588816,paso,seguro / secretos,Gitleaks (principal),2026-12-27T18:13:23+00:00,2026-12-27T18:13:26+00:00,3.0,success
+C04,10,52150588816,paso,seguro / secretos,"TruffleHog (alternativa, sin verificación)",2026-12-27T18:13:26+00:00,2026-12-27T18:13:26+00:00,0.0,skipped
+C04,10,52150588816,paso,seguro / secretos,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:13:26+00:00,2026-12-27T18:13:28+00:00,2.0,success
+C04,10,52150588816,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:28+00:00,2026-12-27T18:13:28+00:00,0.0,success
+C04,10,52150588816,paso,seguro / secretos,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:28+00:00,2026-12-27T18:13:28+00:00,0.0,success
+C04,10,52150588816,paso,seguro / secretos,Complete job,2026-12-27T18:13:28+00:00,2026-12-27T18:13:28+00:00,0.0,success
+C04,10,52150588816,job,seguro / dependencias,,2026-12-27T18:13:18+00:00,2026-12-27T18:13:46+00:00,28.0,success
+C04,10,52150588816,paso,seguro / dependencias,Set up job,2026-12-27T18:13:19+00:00,2026-12-27T18:13:21+00:00,2.0,success
+C04,10,52150588816,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:21+00:00,2026-12-27T18:13:24+00:00,3.0,success
+C04,10,52150588816,paso,seguro / dependencias,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:24+00:00,2026-12-27T18:13:25+00:00,1.0,success
+C04,10,52150588816,paso,seguro / dependencias,"Run echo ""clave=${CONGELADA:+congelada-}${CONGELADA:-$(date -u +%F)}"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:13:25+00:00,2026-12-27T18:13:25+00:00,0.0,success
+C04,10,52150588816,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:13:25+00:00,2026-12-27T18:13:30+00:00,5.0,success
+C04,10,52150588816,paso,seguro / dependencias,Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:13:30+00:00,2026-12-27T18:13:30+00:00,0.0,skipped
+C04,10,52150588816,paso,seguro / dependencias,Bases de vulnerabilidades congeladas (campaña),2026-12-27T18:13:30+00:00,2026-12-27T18:13:30+00:00,0.0,success
+C04,10,52150588816,paso,seguro / dependencias,Trivy fs (principal; solo dependencias de producción),2026-12-27T18:13:30+00:00,2026-12-27T18:13:39+00:00,9.0,success
+C04,10,52150588816,paso,seguro / dependencias,OWASP Dependency-Check (alternativa),2026-12-27T18:13:39+00:00,2026-12-27T18:13:39+00:00,0.0,skipped
+C04,10,52150588816,paso,seguro / dependencias,Versión de las bases usadas,2026-12-27T18:13:39+00:00,2026-12-27T18:13:39+00:00,0.0,success
+C04,10,52150588816,paso,seguro / dependencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:13:39+00:00,2026-12-27T18:13:41+00:00,2.0,success
+C04,10,52150588816,paso,seguro / dependencias,Post Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9,2026-12-27T18:13:41+00:00,2026-12-27T18:13:41+00:00,0.0,success
+C04,10,52150588816,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:41+00:00,2026-12-27T18:13:41+00:00,0.0,success
+C04,10,52150588816,paso,seguro / dependencias,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:41+00:00,2026-12-27T18:13:41+00:00,0.0,success
+C04,10,52150588816,paso,seguro / dependencias,Complete job,2026-12-27T18:13:41+00:00,2026-12-27T18:13:41+00:00,0.0,success
+C04,10,52150588816,job,seguro / puerta-previa,,2026-12-27T18:13:49+00:00,2026-12-27T18:13:58+00:00,9.0,failure
+C04,10,52150588816,paso,seguro / puerta-previa,Set up job,2026-12-27T18:13:50+00:00,2026-12-27T18:13:50+00:00,0.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:50+00:00,2026-12-27T18:13:51+00:00,1.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:51+00:00,2026-12-27T18:13:52+00:00,1.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:13:52+00:00,2026-12-27T18:13:53+00:00,1.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Excepciones,2026-12-27T18:13:53+00:00,2026-12-27T18:13:53+00:00,0.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Puerta previa,2026-12-27T18:13:53+00:00,2026-12-27T18:13:53+00:00,0.0,failure
+C04,10,52150588816,paso,seguro / puerta-previa,"Run echo ""decision=$(jq -r .decision decision-previa.json 2>/dev/null || echo indeterminado)"" >> ""$GITHUB_OUTPUT""",2026-12-27T18:13:53+00:00,2026-12-27T18:13:53+00:00,0.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:13:54+00:00,2026-12-27T18:13:54+00:00,0.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:54+00:00,2026-12-27T18:13:55+00:00,1.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T18:13:55+00:00,2026-12-27T18:13:55+00:00,0.0,success
+C04,10,52150588816,paso,seguro / puerta-previa,Complete job,2026-12-27T18:13:55+00:00,2026-12-27T18:13:55+00:00,0.0,success
+C04,10,52150588816,job,seguro / php,,2026-12-27T18:13:58+00:00,2026-12-27T18:13:58+00:00,0.0,skipped
+C04,10,52150588816,job,seguro / node,,2026-12-27T18:13:58+00:00,2026-12-27T18:13:58+00:00,0.0,skipped
+C04,10,52150588816,job,seguro / resultado,,2026-12-27T18:14:00+00:00,2026-12-27T18:14:03+00:00,3.0,failure
+C04,10,52150588816,paso,seguro / resultado,Set up job,2026-12-27T18:14:01+00:00,2026-12-27T18:14:01+00:00,0.0,success
+C04,10,52150588816,paso,seguro / resultado,El proyecto declara algo que analizar,2026-12-27T18:14:01+00:00,2026-12-27T18:14:01+00:00,0.0,skipped
+C04,10,52150588816,paso,seguro / resultado,Decisión de la puerta,2026-12-27T18:14:01+00:00,2026-12-27T18:14:01+00:00,0.0,failure
+C04,10,52150588816,paso,seguro / resultado,Complete job,2026-12-27T18:14:01+00:00,2026-12-27T18:14:01+00:00,0.0,success
+C04,10,52150588816,job,seguro / java,,2026-12-27T18:13:58+00:00,2026-12-27T18:13:58+00:00,0.0,skipped
+C04,10,52150588816,job,seguro / evidencias,,2026-12-27T18:14:01+00:00,2026-12-27T18:14:13+00:00,12.0,success
+C04,10,52150588816,paso,seguro / evidencias,Set up job,2026-12-27T18:14:01+00:00,2026-12-27T18:14:03+00:00,2.0,success
+C04,10,52150588816,paso,seguro / evidencias,Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333,2026-12-27T18:14:03+00:00,2026-12-27T18:14:03+00:00,0.0,success
+C04,10,52150588816,paso,seguro / evidencias,Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9,2026-12-27T18:14:03+00:00,2026-12-27T18:14:04+00:00,1.0,success
+C04,10,52150588816,paso,seguro / evidencias,Reunir SARIF,2026-12-27T18:14:04+00:00,2026-12-27T18:14:04+00:00,0.0,success
+C04,10,52150588816,paso,seguro / evidencias,Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:14:04+00:00,2026-12-27T18:14:12+00:00,8.0,success
+C04,10,52150588816,paso,seguro / evidencias,Post Run github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066,2026-12-27T18:14:12+00:00,2026-12-27T18:14:12+00:00,0.0,success
+C04,10,52150588816,paso,seguro / evidencias,Complete job,2026-12-27T18:14:12+00:00,2026-12-27T18:14:12+00:00,0.0,success
+C04,10,52150588816,job,seguro / imagen,,2026-12-27T18:13:58+00:00,2026-12-27T18:13:58+00:00,0.0,skipped
+C04,10,52150588816,job,seguro / dast,,2026-12-27T18:13:58+00:00,2026-12-27T18:13:58+00:00,0.0,skipped
+C04,10,52150588816,job,seguro / puerta,,2026-12-27T18:13:59+00:00,2026-12-27T18:13:58+00:00,,skipped
