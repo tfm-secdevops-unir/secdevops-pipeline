@@ -1,0 +1,18 @@
+name: validacion
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  seguro:
+    uses: tfm-secdevops-unir/secdevops-pipeline/.github/workflows/seguro.yml@cf28727fc257efd316ad1f1417053c4d3c71cff5
+    permissions:
+      contents: read
+      id-token: write
+      security-events: write
+    with:
+      proyectos-php: '["app"]'
+      imagenes: '["app"]'
+      semgrep-config: p/php p/owasp-top-ten
