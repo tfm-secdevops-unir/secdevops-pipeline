@@ -4,7 +4,7 @@ COPY pom.xml .
 COPY src ./src
 RUN mvn -B -q package -DskipTests
 
-FROM eclipse-temurin:21-jre-alpine@sha256:ac05c3c42b7c2f1a52c9bd52f01041fa1958231b15ebeae7420429cbc5baf474
+FROM eclipse-temurin:21.0.2_13-jre-alpine
 RUN apk upgrade --no-cache
 COPY --from=build /app/target/prueba-maven-1.0.0.jar /app/app.jar
 USER 65534
