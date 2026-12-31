@@ -120,7 +120,14 @@ def test_cli_codigo_de_salida():
                              '--salida', os.path.join(d, 'decision.json')], capture_output=True)
         roja = subprocess.run([sys.executable, puerta, '--resumenes', d, '--esperados', 'gitleaks', 'semgrep',
                                '--salida', os.path.join(d, 'decision.json')], capture_output=True)
-    assert ok.returncode == 0 and roja.returncode == 1
+        # Una imagen declarada sin informes no puede pasar.
+        sin_imagen = subprocess.run([sys.executable, puerta, '--resumenes', d, '--esperados', 'gitleaks',
+                                     '--imagenes', '["backend"]', '--salida', os.path.join(d, 'decision.json')],
+                                    capture_output=True)
+        with open(os.path.join(d, 'decision.json')) as f:
+            ausentes = [m['herramienta'] for m in json.load(f)['motivos']]
+    assert ausentes == ['trivy-image:backend', 'trivy-config:backend', 'docker-inspect:backend']
+    assert ok.returncode == 0 and roja.returncode == 1 and sin_imagen.returncode == 1
 
 
 def test_normalizar_docker_scout():
