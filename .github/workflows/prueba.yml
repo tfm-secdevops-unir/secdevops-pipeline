@@ -34,7 +34,6 @@ jobs:
     uses: ./.github/workflows/seguro.yml
     permissions:
       contents: read
-      id-token: write
       security-events: write
     with:
       proyectos-node: '["pruebas/node"]'

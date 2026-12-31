@@ -52,7 +52,6 @@ jobs:
     uses: tfm-secdevops-unir/secdevops-pipeline/.github/workflows/seguro.yml@<sha>
     permissions:
       contents: read
-      id-token: write         # la plantilla localiza su propio commit para cargar la puerta
       security-events: write  # SARIF en la pestaña Security
     secrets: inherit           # opcional: DOCKERHUB_USUARIO, DOCKERHUB_TOKEN y NVD_API_KEY
     with:
@@ -73,6 +72,13 @@ jobs:
 | DAST | OWASP ZAP 2.17.0 baseline, solo informa | |
 
 Las herramientas se ejecutan como imágenes de Docker fijadas por versión y digest, sin acciones de terceros.
+
+| Para cambiar | Archivo |
+|---|---|
+| El orden de las etapas o la versión de una herramienta | `.github/workflows/seguro.yml` |
+| El comando de una herramienta | `scripts/herramientas/<herramienta>.sh` |
+| Cómo se lee su informe | `scripts/normalizar.py` |
+| Las reglas que bloquean o avisan | `scripts/puerta.py` y `POLITICA-SEGURIDAD.md` |
 
 | Entrada | Qué recibe |
 |---|---|

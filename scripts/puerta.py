@@ -3,7 +3,7 @@
 Uso:
   puerta.py --resumenes DIR --esperados gitleaks semgrep trivy-fs ... --salida decision.json
             [--excepciones excepciones.json] [--lideres jbroncano,...] [--fecha AAAA-MM-DD]
-            [--fase previa|final] [--modo operativo|completo]
+            [--imagenes '["backend"]'] [--fase previa|final] [--modo operativo|completo]
 
 Estados: pasar, avisar, bloquear e indeterminado. El código de salida es 0 con
 pasar o avisar y 1 con bloquear o indeterminado, para que el check quede en rojo.
@@ -149,6 +149,7 @@ def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument('--resumenes', required=True)
     p.add_argument('--esperados', nargs='*', default=[])
+    p.add_argument('--imagenes', default='[]', help='contextos de las imágenes, en JSON')
     p.add_argument('--excepciones')
     p.add_argument('--lideres', default='')
     p.add_argument('--fecha', default='')
@@ -176,7 +177,10 @@ def main(argv=None):
         except (OSError, ValueError, AttributeError) as e:
             error_excepciones = str(e)
 
-    d = decidir(resumenes, args.esperados, excepciones, lideres, fecha)
+    esperados = list(args.esperados)
+    for imagen in json.loads(args.imagenes):
+        esperados += [f'trivy-image:{imagen}', f'trivy-config:{imagen}', f'docker-inspect:{imagen}']
+    d = decidir(resumenes, esperados, excepciones, lideres, fecha)
     if error_excepciones:  # un archivo de excepciones ilegible no puede ignorarse en silencio
         d['motivos'].append({'regla': 'R8', 'decision': 'indeterminado', 'herramienta': 'excepciones',
                              'hallazgo': None, 'detalle': error_excepciones})
