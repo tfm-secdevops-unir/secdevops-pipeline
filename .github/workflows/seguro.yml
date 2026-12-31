@@ -51,7 +51,7 @@ on:
       semgrep-config:
         description: Paquetes de reglas de Semgrep, separados por espacios
         type: string
-        default: p/javascript p/nodejs p/expressjs p/owasp-top-ten
+        default: p/javascript p/nodejs p/expressjs p/owasp-top-ten r/ajinabraham.njsscan.database.nosql_injection.node_nosqli_js_injection
       excepciones:
         description: Ruta del archivo de excepciones en el proyecto
         type: string

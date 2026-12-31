@@ -1,0 +1,481 @@
+caso,repeticion,run_id,nivel,job,paso,inicio,fin,duracion_s,conclusion
+L01,5,52037021855,job,base / node (backend),,2026-12-27T01:18:17+00:00,2026-12-27T01:18:47+00:00,30.0,success
+L01,5,52037021855,paso,base / node (backend),Set up job,2026-12-27T01:18:18+00:00,2026-12-27T01:18:20+00:00,2.0,success
+L01,5,52037021855,paso,base / node (backend),Initialize containers,2026-12-27T01:18:20+00:00,2026-12-27T01:18:29+00:00,9.0,success
+L01,5,52037021855,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:18:30+00:00,2026-12-27T01:18:32+00:00,2.0,success
+L01,5,52037021855,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:18:32+00:00,2026-12-27T01:18:38+00:00,6.0,success
+L01,5,52037021855,paso,base / node (backend),Run npm ci,2026-12-27T01:18:38+00:00,2026-12-27T01:18:41+00:00,3.0,success
+L01,5,52037021855,paso,base / node (backend),Run npm test,2026-12-27T01:18:41+00:00,2026-12-27T01:18:42+00:00,1.0,success
+L01,5,52037021855,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:18:42+00:00,2026-12-27T01:18:42+00:00,0.0,success
+L01,5,52037021855,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:18:42+00:00,2026-12-27T01:18:43+00:00,1.0,success
+L01,5,52037021855,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:18:43+00:00,2026-12-27T01:18:43+00:00,0.0,success
+L01,5,52037021855,paso,base / node (backend),Stop containers,2026-12-27T01:18:43+00:00,2026-12-27T01:18:43+00:00,0.0,success
+L01,5,52037021855,paso,base / node (backend),Complete job,2026-12-27T01:18:43+00:00,2026-12-27T01:18:43+00:00,0.0,success
+L01,5,52037021855,job,base / politica-ramas,,2026-12-27T01:18:17+00:00,2026-12-27T01:18:20+00:00,3.0,success
+L01,5,52037021855,paso,base / politica-ramas,Set up job,2026-12-27T01:18:18+00:00,2026-12-27T01:18:18+00:00,0.0,success
+L01,5,52037021855,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:18:18+00:00,2026-12-27T01:18:18+00:00,0.0,skipped
+L01,5,52037021855,paso,base / politica-ramas,Complete job,2026-12-27T01:18:18+00:00,2026-12-27T01:18:18+00:00,0.0,success
+L01,5,52037021855,job,base / node (frontend),,2026-12-27T01:18:17+00:00,2026-12-27T01:18:44+00:00,27.0,success
+L01,5,52037021855,paso,base / node (frontend),Set up job,2026-12-27T01:18:17+00:00,2026-12-27T01:18:20+00:00,3.0,success
+L01,5,52037021855,paso,base / node (frontend),Initialize containers,2026-12-27T01:18:20+00:00,2026-12-27T01:18:30+00:00,10.0,success
+L01,5,52037021855,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:18:30+00:00,2026-12-27T01:18:33+00:00,3.0,success
+L01,5,52037021855,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:18:33+00:00,2026-12-27T01:18:38+00:00,5.0,success
+L01,5,52037021855,paso,base / node (frontend),Run npm ci,2026-12-27T01:18:38+00:00,2026-12-27T01:18:40+00:00,2.0,success
+L01,5,52037021855,paso,base / node (frontend),Run npm test,2026-12-27T01:18:40+00:00,2026-12-27T01:18:41+00:00,1.0,success
+L01,5,52037021855,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:18:41+00:00,2026-12-27T01:18:42+00:00,1.0,success
+L01,5,52037021855,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:18:42+00:00,2026-12-27T01:18:42+00:00,0.0,success
+L01,5,52037021855,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:18:42+00:00,2026-12-27T01:18:42+00:00,0.0,success
+L01,5,52037021855,paso,base / node (frontend),Stop containers,2026-12-27T01:18:42+00:00,2026-12-27T01:18:42+00:00,0.0,success
+L01,5,52037021855,paso,base / node (frontend),Complete job,2026-12-27T01:18:42+00:00,2026-12-27T01:18:42+00:00,0.0,success
+L01,5,52037021855,job,seguro,,2026-12-27T01:18:14+00:00,2026-12-27T01:18:14+00:00,0.0,skipped
+L01,5,52037021855,job,base / php,,2026-12-27T01:18:14+00:00,2026-12-27T01:18:14+00:00,0.0,skipped
+L01,5,52037021855,job,base / java,,2026-12-27T01:18:15+00:00,2026-12-27T01:18:14+00:00,,skipped
+L01,5,52037021855,job,base / docker (backend),,2026-12-27T01:18:49+00:00,2026-12-27T01:19:05+00:00,16.0,success
+L01,5,52037021855,paso,base / docker (backend),Set up job,2026-12-27T01:18:50+00:00,2026-12-27T01:18:51+00:00,1.0,success
+L01,5,52037021855,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:18:51+00:00,2026-12-27T01:18:53+00:00,2.0,success
+L01,5,52037021855,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:18:53+00:00,2026-12-27T01:19:02+00:00,9.0,success
+L01,5,52037021855,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:19:02+00:00,2026-12-27T01:19:02+00:00,0.0,success
+L01,5,52037021855,paso,base / docker (backend),Complete job,2026-12-27T01:19:02+00:00,2026-12-27T01:19:02+00:00,0.0,success
+L01,5,52037021855,job,base / docker (frontend),,2026-12-27T01:18:49+00:00,2026-12-27T01:19:03+00:00,14.0,success
+L01,5,52037021855,paso,base / docker (frontend),Set up job,2026-12-27T01:18:50+00:00,2026-12-27T01:18:51+00:00,1.0,success
+L01,5,52037021855,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:18:51+00:00,2026-12-27T01:18:52+00:00,1.0,success
+L01,5,52037021855,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:18:52+00:00,2026-12-27T01:19:01+00:00,9.0,success
+L01,5,52037021855,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:19:01+00:00,2026-12-27T01:19:01+00:00,0.0,success
+L01,5,52037021855,paso,base / docker (frontend),Complete job,2026-12-27T01:19:01+00:00,2026-12-27T01:19:01+00:00,0.0,success
+L01,5,52037021855,job,base / resultado,,2026-12-27T01:19:08+00:00,2026-12-27T01:19:10+00:00,2.0,success
+L01,5,52037021855,paso,base / resultado,Set up job,2026-12-27T01:19:08+00:00,2026-12-27T01:19:08+00:00,0.0,success
+L01,5,52037021855,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:19:08+00:00,2026-12-27T01:19:08+00:00,0.0,skipped
+L01,5,52037021855,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:19:08+00:00,2026-12-27T01:19:09+00:00,1.0,success
+L01,5,52037021855,paso,base / resultado,Complete job,2026-12-27T01:19:09+00:00,2026-12-27T01:19:09+00:00,0.0,success
+L01,4,52037172077,job,base / node (frontend),,2026-12-27T01:19:42+00:00,2026-12-27T01:20:02+00:00,20.0,success
+L01,4,52037172077,paso,base / node (frontend),Set up job,2026-12-27T01:19:43+00:00,2026-12-27T01:19:43+00:00,0.0,success
+L01,4,52037172077,paso,base / node (frontend),Initialize containers,2026-12-27T01:19:44+00:00,2026-12-27T01:19:55+00:00,11.0,success
+L01,4,52037172077,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:19:55+00:00,2026-12-27T01:19:55+00:00,0.0,success
+L01,4,52037172077,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:19:55+00:00,2026-12-27T01:19:56+00:00,1.0,success
+L01,4,52037172077,paso,base / node (frontend),Run npm ci,2026-12-27T01:19:56+00:00,2026-12-27T01:19:58+00:00,2.0,success
+L01,4,52037172077,paso,base / node (frontend),Run npm test,2026-12-27T01:19:58+00:00,2026-12-27T01:19:59+00:00,1.0,success
+L01,4,52037172077,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:19:59+00:00,2026-12-27T01:20:00+00:00,1.0,success
+L01,4,52037172077,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:20:00+00:00,2026-12-27T01:20:00+00:00,0.0,success
+L01,4,52037172077,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:20:00+00:00,2026-12-27T01:20:00+00:00,0.0,success
+L01,4,52037172077,paso,base / node (frontend),Stop containers,2026-12-27T01:20:00+00:00,2026-12-27T01:20:01+00:00,1.0,success
+L01,4,52037172077,paso,base / node (frontend),Complete job,2026-12-27T01:20:01+00:00,2026-12-27T01:20:01+00:00,0.0,success
+L01,4,52037172077,job,base / politica-ramas,,2026-12-27T01:19:42+00:00,2026-12-27T01:19:45+00:00,3.0,success
+L01,4,52037172077,paso,base / politica-ramas,Set up job,2026-12-27T01:19:43+00:00,2026-12-27T01:19:43+00:00,0.0,success
+L01,4,52037172077,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:19:43+00:00,2026-12-27T01:19:43+00:00,0.0,skipped
+L01,4,52037172077,paso,base / politica-ramas,Complete job,2026-12-27T01:19:43+00:00,2026-12-27T01:19:43+00:00,0.0,success
+L01,4,52037172077,job,base / node (backend),,2026-12-27T01:19:43+00:00,2026-12-27T01:20:03+00:00,20.0,success
+L01,4,52037172077,paso,base / node (backend),Set up job,2026-12-27T01:19:43+00:00,2026-12-27T01:19:44+00:00,1.0,success
+L01,4,52037172077,paso,base / node (backend),Initialize containers,2026-12-27T01:19:44+00:00,2026-12-27T01:19:55+00:00,11.0,success
+L01,4,52037172077,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:19:55+00:00,2026-12-27T01:19:55+00:00,0.0,success
+L01,4,52037172077,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:19:55+00:00,2026-12-27T01:19:57+00:00,2.0,success
+L01,4,52037172077,paso,base / node (backend),Run npm ci,2026-12-27T01:19:57+00:00,2026-12-27T01:19:59+00:00,2.0,success
+L01,4,52037172077,paso,base / node (backend),Run npm test,2026-12-27T01:19:59+00:00,2026-12-27T01:20:00+00:00,1.0,success
+L01,4,52037172077,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:20:00+00:00,2026-12-27T01:20:00+00:00,0.0,success
+L01,4,52037172077,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:20:00+00:00,2026-12-27T01:20:00+00:00,0.0,success
+L01,4,52037172077,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:20:00+00:00,2026-12-27T01:20:00+00:00,0.0,success
+L01,4,52037172077,paso,base / node (backend),Stop containers,2026-12-27T01:20:00+00:00,2026-12-27T01:20:01+00:00,1.0,success
+L01,4,52037172077,paso,base / node (backend),Complete job,2026-12-27T01:20:01+00:00,2026-12-27T01:20:01+00:00,0.0,success
+L01,4,52037172077,job,base / php,,2026-12-27T01:19:40+00:00,2026-12-27T01:19:40+00:00,0.0,skipped
+L01,4,52037172077,job,seguro,,2026-12-27T01:19:40+00:00,2026-12-27T01:19:40+00:00,0.0,skipped
+L01,4,52037172077,job,base / java,,2026-12-27T01:19:40+00:00,2026-12-27T01:19:40+00:00,0.0,skipped
+L01,4,52037172077,job,base / docker (backend),,2026-12-27T01:20:06+00:00,2026-12-27T01:20:17+00:00,11.0,success
+L01,4,52037172077,paso,base / docker (backend),Set up job,2026-12-27T01:20:06+00:00,2026-12-27T01:20:07+00:00,1.0,success
+L01,4,52037172077,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:20:07+00:00,2026-12-27T01:20:08+00:00,1.0,success
+L01,4,52037172077,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:20:08+00:00,2026-12-27T01:20:15+00:00,7.0,success
+L01,4,52037172077,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:20:15+00:00,2026-12-27T01:20:15+00:00,0.0,success
+L01,4,52037172077,paso,base / docker (backend),Complete job,2026-12-27T01:20:15+00:00,2026-12-27T01:20:15+00:00,0.0,success
+L01,4,52037172077,job,base / docker (frontend),,2026-12-27T01:20:05+00:00,2026-12-27T01:20:17+00:00,12.0,success
+L01,4,52037172077,paso,base / docker (frontend),Set up job,2026-12-27T01:20:06+00:00,2026-12-27T01:20:07+00:00,1.0,success
+L01,4,52037172077,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:20:07+00:00,2026-12-27T01:20:08+00:00,1.0,success
+L01,4,52037172077,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:20:08+00:00,2026-12-27T01:20:16+00:00,8.0,success
+L01,4,52037172077,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:20:16+00:00,2026-12-27T01:20:16+00:00,0.0,success
+L01,4,52037172077,paso,base / docker (frontend),Complete job,2026-12-27T01:20:16+00:00,2026-12-27T01:20:16+00:00,0.0,success
+L01,4,52037172077,job,base / resultado,,2026-12-27T01:20:20+00:00,2026-12-27T01:20:23+00:00,3.0,success
+L01,4,52037172077,paso,base / resultado,Set up job,2026-12-27T01:20:20+00:00,2026-12-27T01:20:20+00:00,0.0,success
+L01,4,52037172077,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:20:20+00:00,2026-12-27T01:20:20+00:00,0.0,skipped
+L01,4,52037172077,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:20:20+00:00,2026-12-27T01:20:22+00:00,2.0,success
+L01,4,52037172077,paso,base / resultado,Complete job,2026-12-27T01:20:22+00:00,2026-12-27T01:20:22+00:00,0.0,success
+L01,6,52037301605,job,base / politica-ramas,,2026-12-27T01:20:52+00:00,2026-12-27T01:20:54+00:00,2.0,success
+L01,6,52037301605,paso,base / politica-ramas,Set up job,2026-12-27T01:20:52+00:00,2026-12-27T01:20:52+00:00,0.0,success
+L01,6,52037301605,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:20:53+00:00,2026-12-27T01:20:53+00:00,0.0,skipped
+L01,6,52037301605,paso,base / politica-ramas,Complete job,2026-12-27T01:20:53+00:00,2026-12-27T01:20:53+00:00,0.0,success
+L01,6,52037301605,job,base / node (backend),,2026-12-27T01:20:52+00:00,2026-12-27T01:21:12+00:00,20.0,success
+L01,6,52037301605,paso,base / node (backend),Set up job,2026-12-27T01:20:53+00:00,2026-12-27T01:20:54+00:00,1.0,success
+L01,6,52037301605,paso,base / node (backend),Initialize containers,2026-12-27T01:20:54+00:00,2026-12-27T01:21:02+00:00,8.0,success
+L01,6,52037301605,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:02+00:00,2026-12-27T01:21:03+00:00,1.0,success
+L01,6,52037301605,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:21:03+00:00,2026-12-27T01:21:04+00:00,1.0,success
+L01,6,52037301605,paso,base / node (backend),Run npm ci,2026-12-27T01:21:04+00:00,2026-12-27T01:21:09+00:00,5.0,success
+L01,6,52037301605,paso,base / node (backend),Run npm test,2026-12-27T01:21:09+00:00,2026-12-27T01:21:10+00:00,1.0,success
+L01,6,52037301605,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:21:10+00:00,2026-12-27T01:21:10+00:00,0.0,success
+L01,6,52037301605,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:21:10+00:00,2026-12-27T01:21:11+00:00,1.0,success
+L01,6,52037301605,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:11+00:00,2026-12-27T01:21:11+00:00,0.0,success
+L01,6,52037301605,paso,base / node (backend),Stop containers,2026-12-27T01:21:11+00:00,2026-12-27T01:21:11+00:00,0.0,success
+L01,6,52037301605,paso,base / node (backend),Complete job,2026-12-27T01:21:11+00:00,2026-12-27T01:21:11+00:00,0.0,success
+L01,6,52037301605,job,base / node (frontend),,2026-12-27T01:20:53+00:00,2026-12-27T01:21:19+00:00,26.0,success
+L01,6,52037301605,paso,base / node (frontend),Set up job,2026-12-27T01:20:53+00:00,2026-12-27T01:20:54+00:00,1.0,success
+L01,6,52037301605,paso,base / node (frontend),Initialize containers,2026-12-27T01:20:54+00:00,2026-12-27T01:21:04+00:00,10.0,success
+L01,6,52037301605,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:04+00:00,2026-12-27T01:21:05+00:00,1.0,success
+L01,6,52037301605,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:21:05+00:00,2026-12-27T01:21:10+00:00,5.0,success
+L01,6,52037301605,paso,base / node (frontend),Run npm ci,2026-12-27T01:21:10+00:00,2026-12-27T01:21:13+00:00,3.0,success
+L01,6,52037301605,paso,base / node (frontend),Run npm test,2026-12-27T01:21:13+00:00,2026-12-27T01:21:15+00:00,2.0,success
+L01,6,52037301605,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:21:15+00:00,2026-12-27T01:21:15+00:00,0.0,success
+L01,6,52037301605,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:21:15+00:00,2026-12-27T01:21:16+00:00,1.0,success
+L01,6,52037301605,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:16+00:00,2026-12-27T01:21:16+00:00,0.0,success
+L01,6,52037301605,paso,base / node (frontend),Stop containers,2026-12-27T01:21:16+00:00,2026-12-27T01:21:16+00:00,0.0,success
+L01,6,52037301605,paso,base / node (frontend),Complete job,2026-12-27T01:21:16+00:00,2026-12-27T01:21:16+00:00,0.0,success
+L01,6,52037301605,job,seguro,,2026-12-27T01:20:50+00:00,2026-12-27T01:20:49+00:00,,skipped
+L01,6,52037301605,job,base / java,,2026-12-27T01:20:50+00:00,2026-12-27T01:20:49+00:00,,skipped
+L01,6,52037301605,job,base / php,,2026-12-27T01:20:50+00:00,2026-12-27T01:20:49+00:00,,skipped
+L01,6,52037301605,job,base / docker (frontend),,2026-12-27T01:21:21+00:00,2026-12-27T01:21:33+00:00,12.0,success
+L01,6,52037301605,paso,base / docker (frontend),Set up job,2026-12-27T01:21:22+00:00,2026-12-27T01:21:22+00:00,0.0,success
+L01,6,52037301605,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:22+00:00,2026-12-27T01:21:23+00:00,1.0,success
+L01,6,52037301605,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:21:23+00:00,2026-12-27T01:21:32+00:00,9.0,success
+L01,6,52037301605,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:32+00:00,2026-12-27T01:21:32+00:00,0.0,success
+L01,6,52037301605,paso,base / docker (frontend),Complete job,2026-12-27T01:21:32+00:00,2026-12-27T01:21:32+00:00,0.0,success
+L01,6,52037301605,job,base / docker (backend),,2026-12-27T01:21:22+00:00,2026-12-27T01:21:35+00:00,13.0,success
+L01,6,52037301605,paso,base / docker (backend),Set up job,2026-12-27T01:21:23+00:00,2026-12-27T01:21:23+00:00,0.0,success
+L01,6,52037301605,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:23+00:00,2026-12-27T01:21:24+00:00,1.0,success
+L01,6,52037301605,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:21:24+00:00,2026-12-27T01:21:33+00:00,9.0,success
+L01,6,52037301605,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:21:33+00:00,2026-12-27T01:21:33+00:00,0.0,success
+L01,6,52037301605,paso,base / docker (backend),Complete job,2026-12-27T01:21:33+00:00,2026-12-27T01:21:33+00:00,0.0,success
+L01,6,52037301605,job,base / resultado,,2026-12-27T01:21:38+00:00,2026-12-27T01:21:41+00:00,3.0,success
+L01,6,52037301605,paso,base / resultado,Set up job,2026-12-27T01:21:39+00:00,2026-12-27T01:21:39+00:00,0.0,success
+L01,6,52037301605,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:21:39+00:00,2026-12-27T01:21:39+00:00,0.0,skipped
+L01,6,52037301605,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:21:39+00:00,2026-12-27T01:21:39+00:00,0.0,success
+L01,6,52037301605,paso,base / resultado,Complete job,2026-12-27T01:21:39+00:00,2026-12-27T01:21:39+00:00,0.0,success
+L01,3,52037460413,job,base / politica-ramas,,2026-12-27T01:22:18+00:00,2026-12-27T01:22:22+00:00,4.0,success
+L01,3,52037460413,paso,base / politica-ramas,Set up job,2026-12-27T01:22:19+00:00,2026-12-27T01:22:19+00:00,0.0,success
+L01,3,52037460413,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:22:19+00:00,2026-12-27T01:22:19+00:00,0.0,skipped
+L01,3,52037460413,paso,base / politica-ramas,Complete job,2026-12-27T01:22:19+00:00,2026-12-27T01:22:19+00:00,0.0,success
+L01,3,52037460413,job,base / node (backend),,2026-12-27T01:22:18+00:00,2026-12-27T01:22:41+00:00,23.0,success
+L01,3,52037460413,paso,base / node (backend),Set up job,2026-12-27T01:22:18+00:00,2026-12-27T01:22:19+00:00,1.0,success
+L01,3,52037460413,paso,base / node (backend),Initialize containers,2026-12-27T01:22:19+00:00,2026-12-27T01:22:28+00:00,9.0,success
+L01,3,52037460413,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:28+00:00,2026-12-27T01:22:29+00:00,1.0,success
+L01,3,52037460413,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:22:29+00:00,2026-12-27T01:22:32+00:00,3.0,success
+L01,3,52037460413,paso,base / node (backend),Run npm ci,2026-12-27T01:22:32+00:00,2026-12-27T01:22:37+00:00,5.0,success
+L01,3,52037460413,paso,base / node (backend),Run npm test,2026-12-27T01:22:37+00:00,2026-12-27T01:22:39+00:00,2.0,success
+L01,3,52037460413,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:22:39+00:00,2026-12-27T01:22:39+00:00,0.0,success
+L01,3,52037460413,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:22:39+00:00,2026-12-27T01:22:39+00:00,0.0,success
+L01,3,52037460413,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:39+00:00,2026-12-27T01:22:39+00:00,0.0,success
+L01,3,52037460413,paso,base / node (backend),Stop containers,2026-12-27T01:22:39+00:00,2026-12-27T01:22:40+00:00,1.0,success
+L01,3,52037460413,paso,base / node (backend),Complete job,2026-12-27T01:22:40+00:00,2026-12-27T01:22:40+00:00,0.0,success
+L01,3,52037460413,job,base / node (frontend),,2026-12-27T01:22:18+00:00,2026-12-27T01:22:43+00:00,25.0,success
+L01,3,52037460413,paso,base / node (frontend),Set up job,2026-12-27T01:22:19+00:00,2026-12-27T01:22:19+00:00,0.0,success
+L01,3,52037460413,paso,base / node (frontend),Initialize containers,2026-12-27T01:22:19+00:00,2026-12-27T01:22:32+00:00,13.0,success
+L01,3,52037460413,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:32+00:00,2026-12-27T01:22:33+00:00,1.0,success
+L01,3,52037460413,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:22:33+00:00,2026-12-27T01:22:35+00:00,2.0,success
+L01,3,52037460413,paso,base / node (frontend),Run npm ci,2026-12-27T01:22:35+00:00,2026-12-27T01:22:37+00:00,2.0,success
+L01,3,52037460413,paso,base / node (frontend),Run npm test,2026-12-27T01:22:37+00:00,2026-12-27T01:22:38+00:00,1.0,success
+L01,3,52037460413,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:22:38+00:00,2026-12-27T01:22:38+00:00,0.0,success
+L01,3,52037460413,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:22:38+00:00,2026-12-27T01:22:39+00:00,1.0,success
+L01,3,52037460413,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:39+00:00,2026-12-27T01:22:39+00:00,0.0,success
+L01,3,52037460413,paso,base / node (frontend),Stop containers,2026-12-27T01:22:39+00:00,2026-12-27T01:22:40+00:00,1.0,success
+L01,3,52037460413,paso,base / node (frontend),Complete job,2026-12-27T01:22:40+00:00,2026-12-27T01:22:40+00:00,0.0,success
+L01,3,52037460413,job,seguro,,2026-12-27T01:22:15+00:00,2026-12-27T01:22:15+00:00,0.0,skipped
+L01,3,52037460413,job,base / java,,2026-12-27T01:22:15+00:00,2026-12-27T01:22:15+00:00,0.0,skipped
+L01,3,52037460413,job,base / php,,2026-12-27T01:22:16+00:00,2026-12-27T01:22:15+00:00,,skipped
+L01,3,52037460413,job,base / docker (backend),,2026-12-27T01:22:46+00:00,2026-12-27T01:22:58+00:00,12.0,success
+L01,3,52037460413,paso,base / docker (backend),Set up job,2026-12-27T01:22:47+00:00,2026-12-27T01:22:48+00:00,1.0,success
+L01,3,52037460413,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:48+00:00,2026-12-27T01:22:49+00:00,1.0,success
+L01,3,52037460413,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:22:49+00:00,2026-12-27T01:22:56+00:00,7.0,success
+L01,3,52037460413,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:56+00:00,2026-12-27T01:22:56+00:00,0.0,success
+L01,3,52037460413,paso,base / docker (backend),Complete job,2026-12-27T01:22:56+00:00,2026-12-27T01:22:56+00:00,0.0,success
+L01,3,52037460413,job,base / docker (frontend),,2026-12-27T01:22:45+00:00,2026-12-27T01:22:56+00:00,11.0,success
+L01,3,52037460413,paso,base / docker (frontend),Set up job,2026-12-27T01:22:46+00:00,2026-12-27T01:22:47+00:00,1.0,success
+L01,3,52037460413,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:47+00:00,2026-12-27T01:22:47+00:00,0.0,success
+L01,3,52037460413,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:22:47+00:00,2026-12-27T01:22:55+00:00,8.0,success
+L01,3,52037460413,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:22:55+00:00,2026-12-27T01:22:55+00:00,0.0,success
+L01,3,52037460413,paso,base / docker (frontend),Complete job,2026-12-27T01:22:55+00:00,2026-12-27T01:22:55+00:00,0.0,success
+L01,3,52037460413,job,base / resultado,,2026-12-27T01:23:01+00:00,2026-12-27T01:23:04+00:00,3.0,success
+L01,3,52037460413,paso,base / resultado,Set up job,2026-12-27T01:23:01+00:00,2026-12-27T01:23:02+00:00,1.0,success
+L01,3,52037460413,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:23:02+00:00,2026-12-27T01:23:02+00:00,0.0,skipped
+L01,3,52037460413,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:23:02+00:00,2026-12-27T01:23:02+00:00,0.0,success
+L01,3,52037460413,paso,base / resultado,Complete job,2026-12-27T01:23:02+00:00,2026-12-27T01:23:02+00:00,0.0,success
+L01,2,52037614816,job,base / politica-ramas,,2026-12-27T01:23:44+00:00,2026-12-27T01:23:46+00:00,2.0,success
+L01,2,52037614816,paso,base / politica-ramas,Set up job,2026-12-27T01:23:44+00:00,2026-12-27T01:23:44+00:00,0.0,success
+L01,2,52037614816,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:23:44+00:00,2026-12-27T01:23:44+00:00,0.0,skipped
+L01,2,52037614816,paso,base / politica-ramas,Complete job,2026-12-27T01:23:44+00:00,2026-12-27T01:23:44+00:00,0.0,success
+L01,2,52037614816,job,base / node (frontend),,2026-12-27T01:23:44+00:00,2026-12-27T01:24:12+00:00,28.0,success
+L01,2,52037614816,paso,base / node (frontend),Set up job,2026-12-27T01:23:45+00:00,2026-12-27T01:23:47+00:00,2.0,success
+L01,2,52037614816,paso,base / node (frontend),Initialize containers,2026-12-27T01:23:47+00:00,2026-12-27T01:23:57+00:00,10.0,success
+L01,2,52037614816,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:23:57+00:00,2026-12-27T01:23:59+00:00,2.0,success
+L01,2,52037614816,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:23:59+00:00,2026-12-27T01:24:05+00:00,6.0,success
+L01,2,52037614816,paso,base / node (frontend),Run npm ci,2026-12-27T01:24:05+00:00,2026-12-27T01:24:07+00:00,2.0,success
+L01,2,52037614816,paso,base / node (frontend),Run npm test,2026-12-27T01:24:07+00:00,2026-12-27T01:24:08+00:00,1.0,success
+L01,2,52037614816,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:24:08+00:00,2026-12-27T01:24:08+00:00,0.0,success
+L01,2,52037614816,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:24:08+00:00,2026-12-27T01:24:09+00:00,1.0,success
+L01,2,52037614816,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:24:09+00:00,2026-12-27T01:24:09+00:00,0.0,success
+L01,2,52037614816,paso,base / node (frontend),Stop containers,2026-12-27T01:24:09+00:00,2026-12-27T01:24:09+00:00,0.0,success
+L01,2,52037614816,paso,base / node (frontend),Complete job,2026-12-27T01:24:09+00:00,2026-12-27T01:24:09+00:00,0.0,success
+L01,2,52037614816,job,base / node (backend),,2026-12-27T01:23:44+00:00,2026-12-27T01:24:09+00:00,25.0,success
+L01,2,52037614816,paso,base / node (backend),Set up job,2026-12-27T01:23:45+00:00,2026-12-27T01:23:45+00:00,0.0,success
+L01,2,52037614816,paso,base / node (backend),Initialize containers,2026-12-27T01:23:45+00:00,2026-12-27T01:23:58+00:00,13.0,success
+L01,2,52037614816,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:23:58+00:00,2026-12-27T01:23:59+00:00,1.0,success
+L01,2,52037614816,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:23:59+00:00,2026-12-27T01:24:01+00:00,2.0,success
+L01,2,52037614816,paso,base / node (backend),Run npm ci,2026-12-27T01:24:01+00:00,2026-12-27T01:24:05+00:00,4.0,success
+L01,2,52037614816,paso,base / node (backend),Run npm test,2026-12-27T01:24:05+00:00,2026-12-27T01:24:06+00:00,1.0,success
+L01,2,52037614816,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:24:06+00:00,2026-12-27T01:24:06+00:00,0.0,success
+L01,2,52037614816,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:24:06+00:00,2026-12-27T01:24:06+00:00,0.0,success
+L01,2,52037614816,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:24:06+00:00,2026-12-27T01:24:06+00:00,0.0,success
+L01,2,52037614816,paso,base / node (backend),Stop containers,2026-12-27T01:24:06+00:00,2026-12-27T01:24:07+00:00,1.0,success
+L01,2,52037614816,paso,base / node (backend),Complete job,2026-12-27T01:24:07+00:00,2026-12-27T01:24:07+00:00,0.0,success
+L01,2,52037614816,job,seguro,,2026-12-27T01:23:41+00:00,2026-12-27T01:23:41+00:00,0.0,skipped
+L01,2,52037614816,job,base / php,,2026-12-27T01:23:41+00:00,2026-12-27T01:23:41+00:00,0.0,skipped
+L01,2,52037614816,job,base / java,,2026-12-27T01:23:41+00:00,2026-12-27T01:23:41+00:00,0.0,skipped
+L01,2,52037614816,job,base / docker (backend),,2026-12-27T01:24:15+00:00,2026-12-27T01:24:32+00:00,17.0,success
+L01,2,52037614816,paso,base / docker (backend),Set up job,2026-12-27T01:24:16+00:00,2026-12-27T01:24:18+00:00,2.0,success
+L01,2,52037614816,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:24:18+00:00,2026-12-27T01:24:22+00:00,4.0,success
+L01,2,52037614816,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:24:22+00:00,2026-12-27T01:24:31+00:00,9.0,success
+L01,2,52037614816,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:24:31+00:00,2026-12-27T01:24:31+00:00,0.0,success
+L01,2,52037614816,paso,base / docker (backend),Complete job,2026-12-27T01:24:31+00:00,2026-12-27T01:24:31+00:00,0.0,success
+L01,2,52037614816,job,base / docker (frontend),,2026-12-27T01:24:15+00:00,2026-12-27T01:24:32+00:00,17.0,success
+L01,2,52037614816,paso,base / docker (frontend),Set up job,2026-12-27T01:24:16+00:00,2026-12-27T01:24:18+00:00,2.0,success
+L01,2,52037614816,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:24:18+00:00,2026-12-27T01:24:21+00:00,3.0,success
+L01,2,52037614816,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:24:21+00:00,2026-12-27T01:24:29+00:00,8.0,success
+L01,2,52037614816,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:24:29+00:00,2026-12-27T01:24:29+00:00,0.0,success
+L01,2,52037614816,paso,base / docker (frontend),Complete job,2026-12-27T01:24:29+00:00,2026-12-27T01:24:29+00:00,0.0,success
+L01,2,52037614816,job,base / resultado,,2026-12-27T01:24:35+00:00,2026-12-27T01:24:37+00:00,2.0,success
+L01,2,52037614816,paso,base / resultado,Set up job,2026-12-27T01:24:35+00:00,2026-12-27T01:24:36+00:00,1.0,success
+L01,2,52037614816,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:24:36+00:00,2026-12-27T01:24:36+00:00,0.0,skipped
+L01,2,52037614816,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:24:36+00:00,2026-12-27T01:24:36+00:00,0.0,success
+L01,2,52037614816,paso,base / resultado,Complete job,2026-12-27T01:24:36+00:00,2026-12-27T01:24:36+00:00,0.0,success
+L01,1,52037766300,job,base / node (backend),,2026-12-27T01:25:09+00:00,2026-12-27T01:25:38+00:00,29.0,success
+L01,1,52037766300,paso,base / node (backend),Set up job,2026-12-27T01:25:10+00:00,2026-12-27T01:25:12+00:00,2.0,success
+L01,1,52037766300,paso,base / node (backend),Initialize containers,2026-12-27T01:25:12+00:00,2026-12-27T01:25:23+00:00,11.0,success
+L01,1,52037766300,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:23+00:00,2026-12-27T01:25:27+00:00,4.0,success
+L01,1,52037766300,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:25:27+00:00,2026-12-27T01:25:32+00:00,5.0,success
+L01,1,52037766300,paso,base / node (backend),Run npm ci,2026-12-27T01:25:32+00:00,2026-12-27T01:25:35+00:00,3.0,success
+L01,1,52037766300,paso,base / node (backend),Run npm test,2026-12-27T01:25:35+00:00,2026-12-27T01:25:36+00:00,1.0,success
+L01,1,52037766300,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:25:36+00:00,2026-12-27T01:25:36+00:00,0.0,success
+L01,1,52037766300,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:25:36+00:00,2026-12-27T01:25:36+00:00,0.0,success
+L01,1,52037766300,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:36+00:00,2026-12-27T01:25:36+00:00,0.0,success
+L01,1,52037766300,paso,base / node (backend),Stop containers,2026-12-27T01:25:36+00:00,2026-12-27T01:25:36+00:00,0.0,success
+L01,1,52037766300,paso,base / node (backend),Complete job,2026-12-27T01:25:36+00:00,2026-12-27T01:25:36+00:00,0.0,success
+L01,1,52037766300,job,base / node (frontend),,2026-12-27T01:25:09+00:00,2026-12-27T01:25:42+00:00,33.0,success
+L01,1,52037766300,paso,base / node (frontend),Set up job,2026-12-27T01:25:10+00:00,2026-12-27T01:25:11+00:00,1.0,success
+L01,1,52037766300,paso,base / node (frontend),Initialize containers,2026-12-27T01:25:11+00:00,2026-12-27T01:25:25+00:00,14.0,success
+L01,1,52037766300,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:25+00:00,2026-12-27T01:25:29+00:00,4.0,success
+L01,1,52037766300,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:25:29+00:00,2026-12-27T01:25:34+00:00,5.0,success
+L01,1,52037766300,paso,base / node (frontend),Run npm ci,2026-12-27T01:25:34+00:00,2026-12-27T01:25:37+00:00,3.0,success
+L01,1,52037766300,paso,base / node (frontend),Run npm test,2026-12-27T01:25:37+00:00,2026-12-27T01:25:39+00:00,2.0,success
+L01,1,52037766300,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:25:39+00:00,2026-12-27T01:25:39+00:00,0.0,success
+L01,1,52037766300,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:25:39+00:00,2026-12-27T01:25:39+00:00,0.0,success
+L01,1,52037766300,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:39+00:00,2026-12-27T01:25:39+00:00,0.0,success
+L01,1,52037766300,paso,base / node (frontend),Stop containers,2026-12-27T01:25:39+00:00,2026-12-27T01:25:40+00:00,1.0,success
+L01,1,52037766300,paso,base / node (frontend),Complete job,2026-12-27T01:25:40+00:00,2026-12-27T01:25:40+00:00,0.0,success
+L01,1,52037766300,job,base / politica-ramas,,2026-12-27T01:25:11+00:00,2026-12-27T01:25:14+00:00,3.0,success
+L01,1,52037766300,paso,base / politica-ramas,Set up job,2026-12-27T01:25:12+00:00,2026-12-27T01:25:12+00:00,0.0,success
+L01,1,52037766300,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:25:12+00:00,2026-12-27T01:25:12+00:00,0.0,skipped
+L01,1,52037766300,paso,base / politica-ramas,Complete job,2026-12-27T01:25:12+00:00,2026-12-27T01:25:12+00:00,0.0,success
+L01,1,52037766300,job,seguro,,2026-12-27T01:25:07+00:00,2026-12-27T01:25:07+00:00,0.0,skipped
+L01,1,52037766300,job,base / php,,2026-12-27T01:25:07+00:00,2026-12-27T01:25:07+00:00,0.0,skipped
+L01,1,52037766300,job,base / java,,2026-12-27T01:25:14+00:00,2026-12-27T01:25:07+00:00,,skipped
+L01,1,52037766300,job,base / docker (backend),,2026-12-27T01:25:45+00:00,2026-12-27T01:25:56+00:00,11.0,success
+L01,1,52037766300,paso,base / docker (backend),Set up job,2026-12-27T01:25:46+00:00,2026-12-27T01:25:47+00:00,1.0,success
+L01,1,52037766300,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:47+00:00,2026-12-27T01:25:48+00:00,1.0,success
+L01,1,52037766300,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:25:48+00:00,2026-12-27T01:25:54+00:00,6.0,success
+L01,1,52037766300,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:54+00:00,2026-12-27T01:25:54+00:00,0.0,success
+L01,1,52037766300,paso,base / docker (backend),Complete job,2026-12-27T01:25:54+00:00,2026-12-27T01:25:54+00:00,0.0,success
+L01,1,52037766300,job,base / docker (frontend),,2026-12-27T01:25:45+00:00,2026-12-27T01:25:59+00:00,14.0,success
+L01,1,52037766300,paso,base / docker (frontend),Set up job,2026-12-27T01:25:46+00:00,2026-12-27T01:25:47+00:00,1.0,success
+L01,1,52037766300,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:47+00:00,2026-12-27T01:25:48+00:00,1.0,success
+L01,1,52037766300,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:25:48+00:00,2026-12-27T01:25:57+00:00,9.0,success
+L01,1,52037766300,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:25:57+00:00,2026-12-27T01:25:57+00:00,0.0,success
+L01,1,52037766300,paso,base / docker (frontend),Complete job,2026-12-27T01:25:57+00:00,2026-12-27T01:25:57+00:00,0.0,success
+L01,1,52037766300,job,base / resultado,,2026-12-27T01:26:02+00:00,2026-12-27T01:26:05+00:00,3.0,success
+L01,1,52037766300,paso,base / resultado,Set up job,2026-12-27T01:26:02+00:00,2026-12-27T01:26:02+00:00,0.0,success
+L01,1,52037766300,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:26:02+00:00,2026-12-27T01:26:02+00:00,0.0,skipped
+L01,1,52037766300,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:26:02+00:00,2026-12-27T01:26:04+00:00,2.0,success
+L01,1,52037766300,paso,base / resultado,Complete job,2026-12-27T01:26:04+00:00,2026-12-27T01:26:04+00:00,0.0,success
+L01,9,52037918951,job,base / node (backend),,2026-12-27T01:26:35+00:00,2026-12-27T01:26:59+00:00,24.0,success
+L01,9,52037918951,paso,base / node (backend),Set up job,2026-12-27T01:26:35+00:00,2026-12-27T01:26:37+00:00,2.0,success
+L01,9,52037918951,paso,base / node (backend),Initialize containers,2026-12-27T01:26:37+00:00,2026-12-27T01:26:46+00:00,9.0,success
+L01,9,52037918951,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:26:46+00:00,2026-12-27T01:26:50+00:00,4.0,success
+L01,9,52037918951,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:26:50+00:00,2026-12-27T01:26:53+00:00,3.0,success
+L01,9,52037918951,paso,base / node (backend),Run npm ci,2026-12-27T01:26:53+00:00,2026-12-27T01:26:56+00:00,3.0,success
+L01,9,52037918951,paso,base / node (backend),Run npm test,2026-12-27T01:26:56+00:00,2026-12-27T01:26:57+00:00,1.0,success
+L01,9,52037918951,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:26:57+00:00,2026-12-27T01:26:57+00:00,0.0,success
+L01,9,52037918951,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:26:57+00:00,2026-12-27T01:26:57+00:00,0.0,success
+L01,9,52037918951,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:26:57+00:00,2026-12-27T01:26:57+00:00,0.0,success
+L01,9,52037918951,paso,base / node (backend),Stop containers,2026-12-27T01:26:57+00:00,2026-12-27T01:26:57+00:00,0.0,success
+L01,9,52037918951,paso,base / node (backend),Complete job,2026-12-27T01:26:57+00:00,2026-12-27T01:26:57+00:00,0.0,success
+L01,9,52037918951,job,base / politica-ramas,,2026-12-27T01:26:35+00:00,2026-12-27T01:26:38+00:00,3.0,success
+L01,9,52037918951,paso,base / politica-ramas,Set up job,2026-12-27T01:26:36+00:00,2026-12-27T01:26:36+00:00,0.0,success
+L01,9,52037918951,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:26:36+00:00,2026-12-27T01:26:36+00:00,0.0,skipped
+L01,9,52037918951,paso,base / politica-ramas,Complete job,2026-12-27T01:26:36+00:00,2026-12-27T01:26:36+00:00,0.0,success
+L01,9,52037918951,job,base / node (frontend),,2026-12-27T01:26:35+00:00,2026-12-27T01:26:53+00:00,18.0,success
+L01,9,52037918951,paso,base / node (frontend),Set up job,2026-12-27T01:26:36+00:00,2026-12-27T01:26:36+00:00,0.0,success
+L01,9,52037918951,paso,base / node (frontend),Initialize containers,2026-12-27T01:26:36+00:00,2026-12-27T01:26:45+00:00,9.0,success
+L01,9,52037918951,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:26:45+00:00,2026-12-27T01:26:46+00:00,1.0,success
+L01,9,52037918951,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:26:46+00:00,2026-12-27T01:26:47+00:00,1.0,success
+L01,9,52037918951,paso,base / node (frontend),Run npm ci,2026-12-27T01:26:47+00:00,2026-12-27T01:26:49+00:00,2.0,success
+L01,9,52037918951,paso,base / node (frontend),Run npm test,2026-12-27T01:26:49+00:00,2026-12-27T01:26:51+00:00,2.0,success
+L01,9,52037918951,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:26:51+00:00,2026-12-27T01:26:51+00:00,0.0,success
+L01,9,52037918951,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:26:51+00:00,2026-12-27T01:26:51+00:00,0.0,success
+L01,9,52037918951,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:26:51+00:00,2026-12-27T01:26:52+00:00,1.0,success
+L01,9,52037918951,paso,base / node (frontend),Stop containers,2026-12-27T01:26:52+00:00,2026-12-27T01:26:52+00:00,0.0,success
+L01,9,52037918951,paso,base / node (frontend),Complete job,2026-12-27T01:26:52+00:00,2026-12-27T01:26:52+00:00,0.0,success
+L01,9,52037918951,job,seguro,,2026-12-27T01:26:32+00:00,2026-12-27T01:26:32+00:00,0.0,skipped
+L01,9,52037918951,job,base / php,,2026-12-27T01:26:32+00:00,2026-12-27T01:26:32+00:00,0.0,skipped
+L01,9,52037918951,job,base / java,,2026-12-27T01:26:32+00:00,2026-12-27T01:26:32+00:00,0.0,skipped
+L01,9,52037918951,job,base / docker (frontend),,2026-12-27T01:27:02+00:00,2026-12-27T01:27:14+00:00,12.0,success
+L01,9,52037918951,paso,base / docker (frontend),Set up job,2026-12-27T01:27:02+00:00,2026-12-27T01:27:03+00:00,1.0,success
+L01,9,52037918951,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:27:03+00:00,2026-12-27T01:27:04+00:00,1.0,success
+L01,9,52037918951,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:27:04+00:00,2026-12-27T01:27:12+00:00,8.0,success
+L01,9,52037918951,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:27:12+00:00,2026-12-27T01:27:12+00:00,0.0,success
+L01,9,52037918951,paso,base / docker (frontend),Complete job,2026-12-27T01:27:12+00:00,2026-12-27T01:27:12+00:00,0.0,success
+L01,9,52037918951,job,base / docker (backend),,2026-12-27T01:27:01+00:00,2026-12-27T01:27:12+00:00,11.0,success
+L01,9,52037918951,paso,base / docker (backend),Set up job,2026-12-27T01:27:02+00:00,2026-12-27T01:27:03+00:00,1.0,success
+L01,9,52037918951,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:27:03+00:00,2026-12-27T01:27:03+00:00,0.0,success
+L01,9,52037918951,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:27:03+00:00,2026-12-27T01:27:11+00:00,8.0,success
+L01,9,52037918951,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:27:11+00:00,2026-12-27T01:27:11+00:00,0.0,success
+L01,9,52037918951,paso,base / docker (backend),Complete job,2026-12-27T01:27:11+00:00,2026-12-27T01:27:11+00:00,0.0,success
+L01,9,52037918951,job,base / resultado,,2026-12-27T01:27:16+00:00,2026-12-27T01:27:18+00:00,2.0,success
+L01,9,52037918951,paso,base / resultado,Set up job,2026-12-27T01:27:17+00:00,2026-12-27T01:27:17+00:00,0.0,success
+L01,9,52037918951,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:27:17+00:00,2026-12-27T01:27:17+00:00,0.0,skipped
+L01,9,52037918951,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:27:17+00:00,2026-12-27T01:27:17+00:00,0.0,success
+L01,9,52037918951,paso,base / resultado,Complete job,2026-12-27T01:27:17+00:00,2026-12-27T01:27:17+00:00,0.0,success
+L01,8,52038034474,job,base / node (backend),,2026-12-27T01:27:45+00:00,2026-12-27T01:28:14+00:00,29.0,success
+L01,8,52038034474,paso,base / node (backend),Set up job,2026-12-27T01:27:46+00:00,2026-12-27T01:27:47+00:00,1.0,success
+L01,8,52038034474,paso,base / node (backend),Initialize containers,2026-12-27T01:27:48+00:00,2026-12-27T01:27:58+00:00,10.0,success
+L01,8,52038034474,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:27:58+00:00,2026-12-27T01:28:01+00:00,3.0,success
+L01,8,52038034474,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:28:01+00:00,2026-12-27T01:28:06+00:00,5.0,success
+L01,8,52038034474,paso,base / node (backend),Run npm ci,2026-12-27T01:28:06+00:00,2026-12-27T01:28:09+00:00,3.0,success
+L01,8,52038034474,paso,base / node (backend),Run npm test,2026-12-27T01:28:09+00:00,2026-12-27T01:28:10+00:00,1.0,success
+L01,8,52038034474,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:28:10+00:00,2026-12-27T01:28:10+00:00,0.0,success
+L01,8,52038034474,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:28:10+00:00,2026-12-27T01:28:10+00:00,0.0,success
+L01,8,52038034474,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:28:10+00:00,2026-12-27T01:28:11+00:00,1.0,success
+L01,8,52038034474,paso,base / node (backend),Stop containers,2026-12-27T01:28:11+00:00,2026-12-27T01:28:11+00:00,0.0,success
+L01,8,52038034474,paso,base / node (backend),Complete job,2026-12-27T01:28:11+00:00,2026-12-27T01:28:11+00:00,0.0,success
+L01,8,52038034474,job,base / politica-ramas,,2026-12-27T01:27:44+00:00,2026-12-27T01:27:47+00:00,3.0,success
+L01,8,52038034474,paso,base / politica-ramas,Set up job,2026-12-27T01:27:45+00:00,2026-12-27T01:27:45+00:00,0.0,success
+L01,8,52038034474,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:27:45+00:00,2026-12-27T01:27:45+00:00,0.0,skipped
+L01,8,52038034474,paso,base / politica-ramas,Complete job,2026-12-27T01:27:45+00:00,2026-12-27T01:27:45+00:00,0.0,success
+L01,8,52038034474,job,base / node (frontend),,2026-12-27T01:27:44+00:00,2026-12-27T01:28:03+00:00,19.0,success
+L01,8,52038034474,paso,base / node (frontend),Set up job,2026-12-27T01:27:45+00:00,2026-12-27T01:27:46+00:00,1.0,success
+L01,8,52038034474,paso,base / node (frontend),Initialize containers,2026-12-27T01:27:46+00:00,2026-12-27T01:27:55+00:00,9.0,success
+L01,8,52038034474,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:27:55+00:00,2026-12-27T01:27:55+00:00,0.0,success
+L01,8,52038034474,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:27:55+00:00,2026-12-27T01:27:57+00:00,2.0,success
+L01,8,52038034474,paso,base / node (frontend),Run npm ci,2026-12-27T01:27:57+00:00,2026-12-27T01:27:59+00:00,2.0,success
+L01,8,52038034474,paso,base / node (frontend),Run npm test,2026-12-27T01:27:59+00:00,2026-12-27T01:28:00+00:00,1.0,success
+L01,8,52038034474,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:28:00+00:00,2026-12-27T01:28:01+00:00,1.0,success
+L01,8,52038034474,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:28:01+00:00,2026-12-27T01:28:01+00:00,0.0,success
+L01,8,52038034474,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:28:01+00:00,2026-12-27T01:28:01+00:00,0.0,success
+L01,8,52038034474,paso,base / node (frontend),Stop containers,2026-12-27T01:28:01+00:00,2026-12-27T01:28:02+00:00,1.0,success
+L01,8,52038034474,paso,base / node (frontend),Complete job,2026-12-27T01:28:02+00:00,2026-12-27T01:28:02+00:00,0.0,success
+L01,8,52038034474,job,base / php,,2026-12-27T01:27:42+00:00,2026-12-27T01:27:42+00:00,0.0,skipped
+L01,8,52038034474,job,base / java,,2026-12-27T01:27:42+00:00,2026-12-27T01:27:42+00:00,0.0,skipped
+L01,8,52038034474,job,seguro,,2026-12-27T01:27:42+00:00,2026-12-27T01:27:42+00:00,0.0,skipped
+L01,8,52038034474,job,base / docker (backend),,2026-12-27T01:28:17+00:00,2026-12-27T01:28:27+00:00,10.0,success
+L01,8,52038034474,paso,base / docker (backend),Set up job,2026-12-27T01:28:18+00:00,2026-12-27T01:28:18+00:00,0.0,success
+L01,8,52038034474,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:28:18+00:00,2026-12-27T01:28:19+00:00,1.0,success
+L01,8,52038034474,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:28:19+00:00,2026-12-27T01:28:26+00:00,7.0,success
+L01,8,52038034474,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:28:26+00:00,2026-12-27T01:28:26+00:00,0.0,success
+L01,8,52038034474,paso,base / docker (backend),Complete job,2026-12-27T01:28:26+00:00,2026-12-27T01:28:26+00:00,0.0,success
+L01,8,52038034474,job,base / docker (frontend),,2026-12-27T01:28:17+00:00,2026-12-27T01:28:29+00:00,12.0,success
+L01,8,52038034474,paso,base / docker (frontend),Set up job,2026-12-27T01:28:18+00:00,2026-12-27T01:28:18+00:00,0.0,success
+L01,8,52038034474,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:28:18+00:00,2026-12-27T01:28:19+00:00,1.0,success
+L01,8,52038034474,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:28:19+00:00,2026-12-27T01:28:27+00:00,8.0,success
+L01,8,52038034474,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:28:27+00:00,2026-12-27T01:28:27+00:00,0.0,success
+L01,8,52038034474,paso,base / docker (frontend),Complete job,2026-12-27T01:28:27+00:00,2026-12-27T01:28:27+00:00,0.0,success
+L01,8,52038034474,job,base / resultado,,2026-12-27T01:28:31+00:00,2026-12-27T01:28:33+00:00,2.0,success
+L01,8,52038034474,paso,base / resultado,Set up job,2026-12-27T01:28:31+00:00,2026-12-27T01:28:32+00:00,1.0,success
+L01,8,52038034474,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:28:32+00:00,2026-12-27T01:28:32+00:00,0.0,skipped
+L01,8,52038034474,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:28:32+00:00,2026-12-27T01:28:32+00:00,0.0,success
+L01,8,52038034474,paso,base / resultado,Complete job,2026-12-27T01:28:32+00:00,2026-12-27T01:28:32+00:00,0.0,success
+L01,7,52038176290,job,base / politica-ramas,,2026-12-27T01:29:10+00:00,2026-12-27T01:29:12+00:00,2.0,success
+L01,7,52038176290,paso,base / politica-ramas,Set up job,2026-12-27T01:29:11+00:00,2026-12-27T01:29:11+00:00,0.0,success
+L01,7,52038176290,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:29:11+00:00,2026-12-27T01:29:11+00:00,0.0,skipped
+L01,7,52038176290,paso,base / politica-ramas,Complete job,2026-12-27T01:29:11+00:00,2026-12-27T01:29:11+00:00,0.0,success
+L01,7,52038176290,job,base / node (backend),,2026-12-27T01:29:11+00:00,2026-12-27T01:29:42+00:00,31.0,success
+L01,7,52038176290,paso,base / node (backend),Set up job,2026-12-27T01:29:12+00:00,2026-12-27T01:29:14+00:00,2.0,success
+L01,7,52038176290,paso,base / node (backend),Initialize containers,2026-12-27T01:29:14+00:00,2026-12-27T01:29:24+00:00,10.0,success
+L01,7,52038176290,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:24+00:00,2026-12-27T01:29:27+00:00,3.0,success
+L01,7,52038176290,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:29:27+00:00,2026-12-27T01:29:34+00:00,7.0,success
+L01,7,52038176290,paso,base / node (backend),Run npm ci,2026-12-27T01:29:34+00:00,2026-12-27T01:29:38+00:00,4.0,success
+L01,7,52038176290,paso,base / node (backend),Run npm test,2026-12-27T01:29:38+00:00,2026-12-27T01:29:39+00:00,1.0,success
+L01,7,52038176290,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:29:39+00:00,2026-12-27T01:29:39+00:00,0.0,success
+L01,7,52038176290,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:29:39+00:00,2026-12-27T01:29:39+00:00,0.0,success
+L01,7,52038176290,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:39+00:00,2026-12-27T01:29:39+00:00,0.0,success
+L01,7,52038176290,paso,base / node (backend),Stop containers,2026-12-27T01:29:39+00:00,2026-12-27T01:29:39+00:00,0.0,success
+L01,7,52038176290,paso,base / node (backend),Complete job,2026-12-27T01:29:39+00:00,2026-12-27T01:29:39+00:00,0.0,success
+L01,7,52038176290,job,base / node (frontend),,2026-12-27T01:29:10+00:00,2026-12-27T01:29:34+00:00,24.0,success
+L01,7,52038176290,paso,base / node (frontend),Set up job,2026-12-27T01:29:11+00:00,2026-12-27T01:29:12+00:00,1.0,success
+L01,7,52038176290,paso,base / node (frontend),Initialize containers,2026-12-27T01:29:12+00:00,2026-12-27T01:29:21+00:00,9.0,success
+L01,7,52038176290,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:21+00:00,2026-12-27T01:29:21+00:00,0.0,success
+L01,7,52038176290,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:29:21+00:00,2026-12-27T01:29:25+00:00,4.0,success
+L01,7,52038176290,paso,base / node (frontend),Run npm ci,2026-12-27T01:29:25+00:00,2026-12-27T01:29:29+00:00,4.0,success
+L01,7,52038176290,paso,base / node (frontend),Run npm test,2026-12-27T01:29:29+00:00,2026-12-27T01:29:31+00:00,2.0,success
+L01,7,52038176290,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:29:31+00:00,2026-12-27T01:29:31+00:00,0.0,success
+L01,7,52038176290,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:29:31+00:00,2026-12-27T01:29:32+00:00,1.0,success
+L01,7,52038176290,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:32+00:00,2026-12-27T01:29:32+00:00,0.0,success
+L01,7,52038176290,paso,base / node (frontend),Stop containers,2026-12-27T01:29:32+00:00,2026-12-27T01:29:32+00:00,0.0,success
+L01,7,52038176290,paso,base / node (frontend),Complete job,2026-12-27T01:29:32+00:00,2026-12-27T01:29:32+00:00,0.0,success
+L01,7,52038176290,job,base / java,,2026-12-27T01:29:08+00:00,2026-12-27T01:29:08+00:00,0.0,skipped
+L01,7,52038176290,job,base / php,,2026-12-27T01:29:08+00:00,2026-12-27T01:29:08+00:00,0.0,skipped
+L01,7,52038176290,job,seguro,,2026-12-27T01:29:08+00:00,2026-12-27T01:29:08+00:00,0.0,skipped
+L01,7,52038176290,job,base / docker (backend),,2026-12-27T01:29:45+00:00,2026-12-27T01:30:00+00:00,15.0,success
+L01,7,52038176290,paso,base / docker (backend),Set up job,2026-12-27T01:29:46+00:00,2026-12-27T01:29:47+00:00,1.0,success
+L01,7,52038176290,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:47+00:00,2026-12-27T01:29:48+00:00,1.0,success
+L01,7,52038176290,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:29:48+00:00,2026-12-27T01:29:58+00:00,10.0,success
+L01,7,52038176290,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:58+00:00,2026-12-27T01:29:58+00:00,0.0,success
+L01,7,52038176290,paso,base / docker (backend),Complete job,2026-12-27T01:29:58+00:00,2026-12-27T01:29:58+00:00,0.0,success
+L01,7,52038176290,job,base / docker (frontend),,2026-12-27T01:29:45+00:00,2026-12-27T01:29:56+00:00,11.0,success
+L01,7,52038176290,paso,base / docker (frontend),Set up job,2026-12-27T01:29:45+00:00,2026-12-27T01:29:46+00:00,1.0,success
+L01,7,52038176290,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:46+00:00,2026-12-27T01:29:47+00:00,1.0,success
+L01,7,52038176290,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:29:47+00:00,2026-12-27T01:29:55+00:00,8.0,success
+L01,7,52038176290,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:29:55+00:00,2026-12-27T01:29:55+00:00,0.0,success
+L01,7,52038176290,paso,base / docker (frontend),Complete job,2026-12-27T01:29:55+00:00,2026-12-27T01:29:55+00:00,0.0,success
+L01,7,52038176290,job,base / resultado,,2026-12-27T01:30:03+00:00,2026-12-27T01:30:06+00:00,3.0,success
+L01,7,52038176290,paso,base / resultado,Set up job,2026-12-27T01:30:04+00:00,2026-12-27T01:30:04+00:00,0.0,success
+L01,7,52038176290,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:30:04+00:00,2026-12-27T01:30:04+00:00,0.0,skipped
+L01,7,52038176290,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:30:04+00:00,2026-12-27T01:30:04+00:00,0.0,success
+L01,7,52038176290,paso,base / resultado,Complete job,2026-12-27T01:30:04+00:00,2026-12-27T01:30:04+00:00,0.0,success
+L01,10,52038331006,job,base / politica-ramas,,2026-12-27T01:30:36+00:00,2026-12-27T01:30:38+00:00,2.0,success
+L01,10,52038331006,paso,base / politica-ramas,Set up job,2026-12-27T01:30:36+00:00,2026-12-27T01:30:36+00:00,0.0,success
+L01,10,52038331006,paso,base / politica-ramas,main solo acepta PR desde release/* o hotfix/*,2026-12-27T01:30:36+00:00,2026-12-27T01:30:36+00:00,0.0,skipped
+L01,10,52038331006,paso,base / politica-ramas,Complete job,2026-12-27T01:30:36+00:00,2026-12-27T01:30:36+00:00,0.0,success
+L01,10,52038331006,job,base / node (frontend),,2026-12-27T01:30:36+00:00,2026-12-27T01:31:00+00:00,24.0,success
+L01,10,52038331006,paso,base / node (frontend),Set up job,2026-12-27T01:30:37+00:00,2026-12-27T01:30:38+00:00,1.0,success
+L01,10,52038331006,paso,base / node (frontend),Initialize containers,2026-12-27T01:30:38+00:00,2026-12-27T01:30:50+00:00,12.0,success
+L01,10,52038331006,paso,base / node (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:30:50+00:00,2026-12-27T01:30:51+00:00,1.0,success
+L01,10,52038331006,paso,base / node (frontend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:30:51+00:00,2026-12-27T01:30:53+00:00,2.0,success
+L01,10,52038331006,paso,base / node (frontend),Run npm ci,2026-12-27T01:30:53+00:00,2026-12-27T01:30:54+00:00,1.0,success
+L01,10,52038331006,paso,base / node (frontend),Run npm test,2026-12-27T01:30:54+00:00,2026-12-27T01:30:55+00:00,1.0,success
+L01,10,52038331006,paso,base / node (frontend),Run npm run build --if-present,2026-12-27T01:30:55+00:00,2026-12-27T01:30:55+00:00,0.0,success
+L01,10,52038331006,paso,base / node (frontend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:30:55+00:00,2026-12-27T01:30:55+00:00,0.0,success
+L01,10,52038331006,paso,base / node (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:30:55+00:00,2026-12-27T01:30:56+00:00,1.0,success
+L01,10,52038331006,paso,base / node (frontend),Stop containers,2026-12-27T01:30:56+00:00,2026-12-27T01:30:57+00:00,1.0,success
+L01,10,52038331006,paso,base / node (frontend),Complete job,2026-12-27T01:30:57+00:00,2026-12-27T01:30:57+00:00,0.0,success
+L01,10,52038331006,job,base / node (backend),,2026-12-27T01:30:37+00:00,2026-12-27T01:31:08+00:00,31.0,success
+L01,10,52038331006,paso,base / node (backend),Set up job,2026-12-27T01:30:38+00:00,2026-12-27T01:30:40+00:00,2.0,success
+L01,10,52038331006,paso,base / node (backend),Initialize containers,2026-12-27T01:30:40+00:00,2026-12-27T01:30:51+00:00,11.0,success
+L01,10,52038331006,paso,base / node (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:30:51+00:00,2026-12-27T01:30:53+00:00,2.0,success
+L01,10,52038331006,paso,base / node (backend),Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:30:53+00:00,2026-12-27T01:31:00+00:00,7.0,success
+L01,10,52038331006,paso,base / node (backend),Run npm ci,2026-12-27T01:31:00+00:00,2026-12-27T01:31:03+00:00,3.0,success
+L01,10,52038331006,paso,base / node (backend),Run npm test,2026-12-27T01:31:03+00:00,2026-12-27T01:31:04+00:00,1.0,success
+L01,10,52038331006,paso,base / node (backend),Run npm run build --if-present,2026-12-27T01:31:04+00:00,2026-12-27T01:31:04+00:00,0.0,success
+L01,10,52038331006,paso,base / node (backend),Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1,2026-12-27T01:31:04+00:00,2026-12-27T01:31:04+00:00,0.0,success
+L01,10,52038331006,paso,base / node (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:31:04+00:00,2026-12-27T01:31:05+00:00,1.0,success
+L01,10,52038331006,paso,base / node (backend),Stop containers,2026-12-27T01:31:05+00:00,2026-12-27T01:31:05+00:00,0.0,success
+L01,10,52038331006,paso,base / node (backend),Complete job,2026-12-27T01:31:05+00:00,2026-12-27T01:31:05+00:00,0.0,success
+L01,10,52038331006,job,base / java,,2026-12-27T01:30:34+00:00,2026-12-27T01:30:33+00:00,,skipped
+L01,10,52038331006,job,seguro,,2026-12-27T01:30:34+00:00,2026-12-27T01:30:33+00:00,,skipped
+L01,10,52038331006,job,base / php,,2026-12-27T01:30:34+00:00,2026-12-27T01:30:33+00:00,,skipped
+L01,10,52038331006,job,base / docker (backend),,2026-12-27T01:31:11+00:00,2026-12-27T01:31:21+00:00,10.0,success
+L01,10,52038331006,paso,base / docker (backend),Set up job,2026-12-27T01:31:12+00:00,2026-12-27T01:31:12+00:00,0.0,success
+L01,10,52038331006,paso,base / docker (backend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:31:12+00:00,2026-12-27T01:31:13+00:00,1.0,success
+L01,10,52038331006,paso,base / docker (backend),"Run docker build ""$CONTEXTO""",2026-12-27T01:31:13+00:00,2026-12-27T01:31:20+00:00,7.0,success
+L01,10,52038331006,paso,base / docker (backend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:31:20+00:00,2026-12-27T01:31:20+00:00,0.0,success
+L01,10,52038331006,paso,base / docker (backend),Complete job,2026-12-27T01:31:20+00:00,2026-12-27T01:31:20+00:00,0.0,success
+L01,10,52038331006,job,base / docker (frontend),,2026-12-27T01:31:11+00:00,2026-12-27T01:31:28+00:00,17.0,success
+L01,10,52038331006,paso,base / docker (frontend),Set up job,2026-12-27T01:31:12+00:00,2026-12-27T01:31:13+00:00,1.0,success
+L01,10,52038331006,paso,base / docker (frontend),Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:31:13+00:00,2026-12-27T01:31:14+00:00,1.0,success
+L01,10,52038331006,paso,base / docker (frontend),"Run docker build ""$CONTEXTO""",2026-12-27T01:31:14+00:00,2026-12-27T01:31:26+00:00,12.0,success
+L01,10,52038331006,paso,base / docker (frontend),Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,2026-12-27T01:31:26+00:00,2026-12-27T01:31:26+00:00,0.0,success
+L01,10,52038331006,paso,base / docker (frontend),Complete job,2026-12-27T01:31:26+00:00,2026-12-27T01:31:26+00:00,0.0,success
+L01,10,52038331006,job,base / resultado,,2026-12-27T01:31:31+00:00,2026-12-27T01:31:36+00:00,5.0,success
+L01,10,52038331006,paso,base / resultado,Set up job,2026-12-27T01:31:32+00:00,2026-12-27T01:31:32+00:00,0.0,success
+L01,10,52038331006,paso,base / resultado,El proyecto declara algo que construir,2026-12-27T01:31:32+00:00,2026-12-27T01:31:32+00:00,0.0,skipped
+L01,10,52038331006,paso,base / resultado,"Run test ""$CORRECTO"" = ""true""",2026-12-27T01:31:32+00:00,2026-12-27T01:31:33+00:00,1.0,success
+L01,10,52038331006,paso,base / resultado,Complete job,2026-12-27T01:31:33+00:00,2026-12-27T01:31:33+00:00,0.0,success

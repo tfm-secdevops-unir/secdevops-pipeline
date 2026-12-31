@@ -84,7 +84,7 @@ Las herramientas se ejecutan como imágenes de Docker fijadas por versión y dig
 |---|---|
 | Las de `base.yml` | Proyectos, imágenes, `mongo` y versiones, con el mismo significado. |
 | `modo` | `operativo` (por defecto) o `completo`. |
-| `semgrep-config` | Paquetes de Semgrep. Por defecto `p/javascript p/nodejs p/expressjs p/owasp-top-ten`. |
+| `semgrep-config` | Paquetes de Semgrep. Por defecto `p/javascript p/nodejs p/expressjs p/owasp-top-ten r/ajinabraham.njsscan.database.nosql_injection.node_nosqli_js_injection` (la última es una regla suelta, de inyección NoSQL). |
 | `excepciones` | Archivo de excepciones. Por defecto `.github/excepciones.yml`. |
 | `lideres-seguridad` | Usuarios que pueden aprobar excepciones, separados por comas. |
 | `fecha-referencia` | Fecha con la que se valida la caducidad de las excepciones. Vacía, la del día. |
