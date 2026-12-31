@@ -1,0 +1,69 @@
+name: publicar
+
+# Sube al registro de GitHub (ghcr.io) las imágenes que analizó seguro.yml en esta misma ejecución.
+# Va aparte de seguro.yml para que solo los proyectos que publican concedan packages: write.
+
+on:
+  workflow_call:
+    inputs:
+      imagenes:
+        description: 'La misma lista que recibe seguro.yml, en el mismo orden. Ejemplo: ["backend","frontend"]'
+        type: string
+        required: true
+
+permissions: {}
+
+jobs:
+  publicar:
+    # Un PR todavía no está integrado: nunca publica.
+    if: ${{ !startsWith(github.event_name, 'pull_request') }}
+    runs-on: ubuntu-24.04
+    permissions:
+      packages: write
+    strategy:
+      fail-fast: false
+      matrix:
+        contexto: ${{ fromJSON(inputs.imagenes) }}
+    env:
+      CONTEXTO: ${{ matrix.contexto }}
+      IMAGEN: seguro/imagen-${{ strategy.job-index }}:ci # el nombre que le puso seguro.yml
+    steps:
+      # 1. La puerta final tiene que haber dado paso.
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: decision-final
+      - name: Comprobar la decisión de la puerta
+        run: |
+          decision=$(jq -r .decision decision.json)
+          echo "Decisión de la puerta: $decision"
+          [ "$decision" = pasar ] || [ "$decision" = avisar ]
+
+      # 2. La imagen tiene que ser la analizada: no se vuelve a construir.
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: imagen-${{ strategy.job-index }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: informes-imagen-${{ strategy.job-index }}
+          path: informes
+      - name: Comprobar que es la imagen analizada
+        run: |
+          docker load -i imagen.tar
+          cargada=$(docker image inspect -f '{{.Id}}' "$IMAGEN")
+          analizada=$(jq -r '.[0].Id' informes/docker-inspect.json)
+          echo "Analizada: $analizada"
+          echo "Cargada:   $cargada"
+          [ "$cargada" = "$analizada" ]
+
+      # 3. Subirla, con el commit como etiqueta.
+      - name: Publicar en ghcr.io
+        run: |
+          destino=ghcr.io/$GITHUB_REPOSITORY/$CONTEXTO
+          destino=${destino%/.} # contexto ".": la imagen se llama como el repositorio
+          destino=${destino,,}:$GITHUB_SHA # el registro solo admite minúsculas
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker tag "$IMAGEN" "$destino"
+          docker push "$destino"
+          echo "Publicada: \`$(docker image inspect -f '{{index .RepoDigests 0}}' "$destino")\`" >> "$GITHUB_STEP_SUMMARY"
+        env:
+          TOKEN: ${{ github.token }}
