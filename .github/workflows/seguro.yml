@@ -76,6 +76,10 @@ on:
         description: URL que debe responder 200 antes de lanzar ZAP
         type: string
         default: http://localhost:8080/api/health
+      guardar-imagenes:
+        description: Guarda las imágenes analizadas para que publicar.yml las suba al registro
+        type: boolean
+        default: false
       simular:
         description: 'Solo para los casos de lógica de la puerta: fallo-herramienta (P02) o informe-invalido (P03)'
         type: string
@@ -403,7 +407,7 @@ jobs:
           restore-keys: ${{ inputs.fecha-referencia == '' && 'grype-db-' || '' }}
       - *congelar-bases
       # Construcción
-      - name: Construir la imagen (no se publica)
+      - name: Construir la imagen (la publica publicar.yml, si el proyecto lo usa)
         run: docker build -t "$IMAGEN" "app/$CONTEXTO"
       # Análisis
       - name: Trivy image (principal)
@@ -445,6 +449,16 @@ jobs:
         with:
           name: informes-imagen-${{ strategy.job-index }}
           path: informes/
+      # Imagen para publicar.yml
+      - name: Guardar la imagen analizada
+        if: inputs.guardar-imagenes
+        run: docker save -o imagen.tar "$IMAGEN"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: inputs.guardar-imagenes
+        with:
+          name: imagen-${{ strategy.job-index }}
+          path: imagen.tar
+          retention-days: 1
 
   # ---------- 5. Puerta final ----------
 
@@ -519,6 +533,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          pattern: '{informes,decision}-*' # sin las imágenes guardadas para publicar
           path: evidencias
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

@@ -89,7 +89,31 @@ Las herramientas se ejecutan como imágenes de Docker fijadas por versión y dig
 | `lideres-seguridad` | Usuarios que pueden aprobar excepciones, separados por comas. |
 | `fecha-referencia` | Fecha con la que se valida la caducidad de las excepciones. Vacía, la del día. |
 | `compose`, `staging-url`, `staging-salud` | Staging efímero y DAST después de la decisión. Sin `compose` no hay DAST. |
+| `guardar-imagenes` | `true` guarda las imágenes analizadas para `publicar.yml`. Por defecto `false`. |
 | `simular` | Solo para evaluar la puerta: `fallo-herramienta` o `informe-invalido`. |
+
+## Publicar las imágenes
+
+`publicar.yml` es opcional. Sube a `ghcr.io` las imágenes que analizó `seguro.yml` en la misma ejecución, sin reconstruirlas, y solo si la puerta final dio `pasar` o `avisar`. En un PR no publica.
+
+```yaml
+jobs:
+  seguro:
+    # como en el ejemplo anterior, y además:
+    with:
+      guardar-imagenes: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+
+  publicar:
+    needs: seguro
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    uses: tfm-secdevops-unir/secdevops-pipeline/.github/workflows/publicar.yml@<sha>
+    permissions:
+      packages: write
+    with:
+      imagenes: '["backend","frontend"]'  # la misma lista que en seguro
+```
+
+Cada imagen queda como `ghcr.io/<organización>/<repositorio>/<contexto>:<commit>`.
 
 ## Evaluación
 
